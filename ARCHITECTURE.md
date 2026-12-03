@@ -1,17 +1,18 @@
 # Architecture
 
-EROOM is a Vite multi-page site. Home is a React application. The other pages are standalone HTML with inline CSS, no JavaScript and no extra requests.
+EROOM is a Vite multi-page site in plain HTML, CSS and TypeScript, with no runtime dependencies. Pages are connected by ordinary links and stay readable without JavaScript.
 
-| URL | Source | Technology |
-|---|---|---|
-| `/` | `index.html`, `src/` | React |
-| `/explore` | `explore.html` | HTML and CSS |
-| `/resources` | `resources.html` | HTML and CSS |
-| `/impact` | `impact.html` | HTML and CSS |
-| Any other URL | `404.html` | HTML and CSS, with a 404 status |
+| URL | Source |
+|---|---|
+| `/` | `index.html`, `src/home.ts` |
+| `/explore`, `/lab`, `/challenge`, `/impact`, `/resources` | the `.html` file with the same name |
+| Any other URL | `404.html`, with a 404 status |
 
-Pages are connected by ordinary links, so each navigation loads a full document. When a link changes, update it in all four HTML files and in `src/components/Navigation.tsx`.
+- `src/stages.ts` lists the six stages. When a page is added or renamed, also update the navigation in every HTML file.
+- `src/mission.css` is the shared design system.
+- `src/journey.ts` and `src/journey.css` are the journey-weight bar. A plugin in `vite.config.ts` adds it to every page.
+- `scripts/` holds the browser measurements. `scripts/browser.mjs` is shared by all of them.
 
-The host must serve `/explore` and `/explore/` from `explore.html`, likewise for the other two pages, and `404.html` for unknown URLs. The small plugin in `vite.config.ts` does this for `npm run dev` and `npm run preview` only. Configure the production host separately, and do not enable a single-page-app fallback.
+## Hosting
 
-The Home dashboard reads browser timing entries for Home only. Page comparisons come from `scripts/measure.mjs`.
+The host must serve `/explore` and `/explore/` from `explore.html`, likewise for the other pages, and `404.html` for unknown URLs. A plugin in `vite.config.ts` does this for `npm run dev` and `npm run preview` only. Do not enable a single-page-app fallback.

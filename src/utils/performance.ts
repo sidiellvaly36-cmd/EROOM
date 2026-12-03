@@ -11,9 +11,12 @@ function categoryFor(entry: PerformanceResourceTiming): keyof ResourceBreakdown 
   return 'other'
 }
 
+// Browsers do not reveal exact header sizes. They report a fixed 300 bytes per response.
+export const HEADERS = 300
+
 // A cached file reports 0 bytes, or only its headers when the server confirms it is unchanged.
-function isCached(entry: PerformanceResourceTiming): boolean {
-  return entry.transferSize === 0 || entry.transferSize < entry.encodedBodySize
+export function downloadedBytes({ transferSize }: PerformanceResourceTiming): number {
+  return transferSize > HEADERS ? transferSize : 0
 }
 
 export function measurePageResources(pageId: string): PageMeasurement {
@@ -26,10 +29,10 @@ export function measurePageResources(pageId: string): PageMeasurement {
   let missingTransferSize = false
 
   if (navigation) {
-    const navigationTransfer = navigation.transferSize
+    const navigationTransfer = downloadedBytes(navigation)
     const navigationEncoded = navigation.encodedBodySize
     const navigationDecoded = navigation.decodedBodySize
-    if (isCached(navigation)) missingTransferSize = true
+    if (!navigationTransfer) missingTransferSize = true
     transferBytes += navigationTransfer
     encodedBytes += navigationEncoded
     decodedBytes += navigationDecoded
@@ -37,11 +40,12 @@ export function measurePageResources(pageId: string): PageMeasurement {
   }
 
   for (const entry of entries) {
-    if (isCached(entry)) missingTransferSize = true
-    transferBytes += entry.transferSize
+    const transfer = downloadedBytes(entry)
+    if (!transfer) missingTransferSize = true
+    transferBytes += transfer
     encodedBytes += entry.encodedBodySize
     decodedBytes += entry.decodedBodySize
-    breakdown[categoryFor(entry)] += entry.transferSize
+    breakdown[categoryFor(entry)] += transfer
   }
 
   return {
@@ -76,11 +80,4 @@ export function calculateReduction(previous?: PageMeasurement, current?: PageMea
 // 14 KB is read as 14,000 bytes, the stricter interpretation.
 export function weightLimit(previousBytes: number): number {
   return Math.max(14_000, (previousBytes * 2) / 3)
-}
-
-export function formatBytes(bytes: number): string {
-  if (!Number.isFinite(bytes) || bytes <= 0) return '0 B'
-  const units = ['B', 'KB', 'MB']
-  const index = Math.min(Math.floor(Math.log(bytes) / Math.log(1024)), units.length - 1)
-  return `${(bytes / 1024 ** index).toFixed(index === 0 ? 0 : 1)} ${units[index]}`
 }

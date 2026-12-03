@@ -1,0 +1,5 @@
+html { padding-bottom: 5.5rem; scroll-padding-bottom: 5.5rem }
+#journey { position: fixed; inset: auto 0 0; z-index: 30; display: flex; flex-wrap: wrap; justify-content: center; gap: .1rem 1.5rem; padding: .6rem 1rem; font: .85rem/1.5 system-ui, sans-serif; color: #9aa6b2; background: #0b1020; border-top: 2px solid #b7f34a }
+#journey b { color: #f5f7f2; font-variant-numeric: tabular-nums }
+#journey[data-rule^=PASS] span:last-child b { color: #b7f34a }
+#journey[data-rule=FAIL] span:last-child b { color: #ff9a85 }

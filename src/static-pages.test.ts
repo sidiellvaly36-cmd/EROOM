@@ -1,23 +1,31 @@
 import { describe, expect, it } from 'vitest'
+import home from '../index.html?raw'
 import explore from '../explore.html?raw'
+import lab from '../lab.html?raw'
+import challenge from '../challenge.html?raw'
 import resources from '../resources.html?raw'
 import impact from '../impact.html?raw'
+import { stages } from './stages'
 
 describe.each([
+  ['/', home],
   ['/explore', explore],
+  ['/lab', lab],
+  ['/challenge', challenge],
   ['/resources', resources],
   ['/impact', impact],
 ])('%s', (path, html) => {
   const page = new DOMParser().parseFromString(html, 'text/html')
 
-  it('is standalone HTML without scripts or extra requests', () => {
-    expect(page.querySelector('script, img, iframe, link[rel="stylesheet"]')).toBeNull()
+  it('is plain HTML that adds no media, and no scripts except on Home', () => {
+    expect(page.querySelector('img, iframe, video')).toBeNull()
+    expect(page.querySelectorAll('script')).toHaveLength(path === '/' ? 1 : 0)
     expect(page.querySelector('link[rel="icon"]')?.getAttribute('href')).toMatch(/^data:/)
   })
 
-  it('links to all four pages and marks the current one', () => {
+  it('links to all six stages and marks the current one', () => {
     const links = [...page.querySelectorAll('nav[aria-label="Primary navigation"] a:not(:has(b))')]
-    expect(links.map((link) => link.getAttribute('href'))).toEqual(['/', '/explore', '/resources', '/impact'])
+    expect(links.map((link) => link.getAttribute('href'))).toEqual(stages.map((stage) => stage[1]))
     expect(page.querySelector('[aria-current="page"]')?.getAttribute('href')).toBe(path)
   })
 

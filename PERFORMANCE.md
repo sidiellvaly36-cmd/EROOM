@@ -17,6 +17,28 @@ Requires Node.js 22.18 or later, and Chrome or Edge. Set `CHROME_PATH` to choose
 
 The command exits with code 1 if any check or transition fails.
 
+## Journey indicator
+
+Every page shows a bar with the visitor's journey so far. It keeps these figures separate:
+
+| Figure | How it is calculated |
+|---|---|
+| Page weight | Everything the page needs on a first visit, as measured by `npm run weigh`. Files that interactive features load later are added. Caching does not change it. |
+| Downloaded now | Files downloaded during this visit to the page, as reported by the browser. Files reused from the cache count as 0. |
+| Session total | The sum of "Downloaded now" for every visit in this browser tab. Each visit has one record, so nothing is counted twice. |
+| Challenge rule | Compares page weight with the last different stage visited, and says which condition is met: one third lighter, or under 14 KB. The first stage visited shows "Starting page". |
+
+The 404 page adds to the session total, but it is not a stage and is never used in a comparison.
+
+`npm run weigh` must run between two builds, because the recorded weights are written into the pages. `npm run check` does this. `npm run journey` tests the indicator against the bytes the browser received.
+
+Known limits:
+
+- Browsers report a fixed 300 bytes for response headers, so totals differ slightly from the real figure.
+- When a server confirms that a cached file is unchanged, its short reply (about 130 to 180 bytes) is not counted.
+- A session covers one tab. A link opened in a new tab may start a new total.
+- The session total needs JavaScript. Without it, the bar shows the stage and page weight only.
+
 ## Limits
 
 Results depend on the server's compression and headers. The small pages are sensitive to both, so measure the deployed site separately before quoting figures for it.

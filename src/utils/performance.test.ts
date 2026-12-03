@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { calculateReduction, formatBytes, measurePageResources, weightLimit } from './performance'
+import { calculateReduction, measurePageResources, weightLimit } from './performance'
 import type { PageMeasurement } from '../types/performance'
 
 function measurement(bytes: number, reliable = true): PageMeasurement {
@@ -49,11 +49,5 @@ describe('weightLimit', () => {
     expect(weightLimit(30_000)).toBe(20_000)
     expect(weightLimit(21_000)).toBe(14_000)
     expect(weightLimit(1_000)).toBe(14_000)
-  })
-})
-
-describe('formatBytes', () => {
-  it('formats byte values', () => {
-    expect(formatBytes(1024)).toBe('1.0 KB')
   })
 })

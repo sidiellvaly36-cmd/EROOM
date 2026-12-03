@@ -1,30 +1,27 @@
 # Optimization report
 
-## Cold-load bytes before and after the hybrid restructure
+## Cold-load bytes
 
-| Page | React single-page app | Hybrid site | Requests |
-|---|---:|---:|---:|
-| Home | 77,139 | 73,255 | 5 → 3 |
-| Explore | 76,898 | 2,435 | 5 → 1 |
-| Resources | 77,069 | 1,453 | 5 → 1 |
-| Impact | 77,164 | 1,188 | 5 → 1 |
+| Page | Original React app | Current site |
+|---|---:|---:|
+| Home | 77,139 | 6,711 |
+| Explore | 76,898 | 4,951 |
+| Resources | 77,069 | 3,988 |
+| Impact | 77,164 | 3,424 |
+| Lab | none | 4,588 |
+| Challenge | none | 4,636 |
 
-Measured with `npm run measure` on 2026-12-03. The earlier version is Git commit `e11048a`.
+Measured with `npm run measure` on 2026-12-03. The original version is Git commit `e11048a`.
 
 ## Changes
 
-- Explore, Resources and Impact no longer load React or any other JavaScript.
-- Each of those pages carries only its own CSS, inline.
-- Home no longer loads CSS for other pages, or a separate file for its own content.
-- The starter favicon was replaced by a small inline icon on Home and Explore. Resources and Impact have no icon.
+- Removed React from every page. It was about 70 KB of each page load.
+- Pages share one small stylesheet and one small script, so the browser can reuse them.
+- Fonts come from the visitor's device. There are no images.
 
-## Content changes that affect the figures
+## Content changes
 
-- Explore gained short explanations and a Chrome DevTools measuring guide. The guide added 270 bytes.
-- Resources gained four references on eco-design and accessibility, which added 283 bytes.
-- These additions make the earlier page heavier in each comparison, so they raise the reduction percentages. They do not change any PASS result.
-- Explore's percentage bars were removed because they were not based on measurements.
-- Impact's decorative bar chart was removed.
+Page content has changed since the original version, so the figures compare pages with the same purpose, not identical pages.
 
 ## Remaining
 

@@ -1,0 +1,15 @@
+:root { --navy: #0b1020; --surface: #121a2b; --lime: #b7f34a; --white: #f5f7f2; --muted: #9aa6b2; --display: Bahnschrift, "DIN Alternate", "Avenir Next Condensed", system-ui, sans-serif; color-scheme: dark }
+* { box-sizing: border-box }
+body { margin: 0; font: 1.0625rem/1.65 system-ui, sans-serif; color: var(--muted); background: var(--navy) }
+header, main { max-width: 72rem; margin: auto; padding: 1rem }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center }
+a { color: var(--lime) }
+header a { display: inline-block; padding: .5rem; color: var(--white); text-decoration: none }
+header a:hover, [aria-current] { text-decoration: underline var(--lime) 2px; text-underline-offset: .4em }
+.brand { font-weight: 800 }
+.skip:not(:focus) { position: absolute; top: -5rem }
+:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px }
+main { padding-block: clamp(2rem, 8vw, 6rem) }
+h1, h2, summary, strong { color: var(--white) }
+h1 { max-width: 12ch; margin: 0 0 1.5rem; font: 700 clamp(3rem, 11vw, 8rem)/.92 var(--display); letter-spacing: -.03em }
+p { max-width: 62ch }
