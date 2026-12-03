@@ -1,0 +1,280 @@
+{
+  "measuredAt": "2026-12-03T20:05:16.248Z",
+  "browser": "Chrome/158.0.8127.37",
+  "node": "v25.8.1",
+  "runs": 5,
+  "thresholdPercent": 33.333333333333336,
+  "cold": [
+    {
+      "label": "Home",
+      "path": "/",
+      "medianBytes": 77139,
+      "samples": [
+        77139,
+        77139,
+        77139,
+        77139,
+        77139
+      ],
+      "requests": [
+        {
+          "path": "/",
+          "type": "Document",
+          "status": 200,
+          "encoding": "none",
+          "bytes": 898
+        },
+        {
+          "path": "/assets/index-CJKcDWu1.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2297
+        },
+        {
+          "path": "/assets/index-B0srs0-j.js",
+          "type": "Script",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 70846
+        },
+        {
+          "path": "/assets/Home-BP91dLrf.js",
+          "type": "Script",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1292
+        },
+        {
+          "path": "/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1806
+        }
+      ],
+      "dashboard": {
+        "heading": "Less weight.More web.",
+        "page": "Home",
+        "status": "INSUFFICIENT DATA",
+        "transferred": "75.1 KB",
+        "reduction": "Insufficient data"
+      }
+    },
+    {
+      "label": "Explore",
+      "path": "/explore",
+      "medianBytes": 76898,
+      "samples": [
+        76898,
+        76898,
+        76898,
+        76898,
+        76898
+      ],
+      "requests": [
+        {
+          "path": "/explore",
+          "type": "Document",
+          "status": 200,
+          "encoding": "none",
+          "bytes": 898
+        },
+        {
+          "path": "/assets/index-CJKcDWu1.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2297
+        },
+        {
+          "path": "/assets/index-B0srs0-j.js",
+          "type": "Script",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 70846
+        },
+        {
+          "path": "/assets/Explore-DVf8wBPo.js",
+          "type": "Script",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1051
+        },
+        {
+          "path": "/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1806
+        }
+      ],
+      "dashboard": {
+        "heading": "Cut the unnecessary.",
+        "page": "Explore",
+        "status": "INSUFFICIENT DATA",
+        "transferred": "74.9 KB",
+        "reduction": "Insufficient data"
+      }
+    },
+    {
+      "label": "Resources",
+      "path": "/resources",
+      "medianBytes": 77069,
+      "samples": [
+        77069,
+        77069,
+        77069,
+        77069,
+        77069
+      ],
+      "requests": [
+        {
+          "path": "/resources",
+          "type": "Document",
+          "status": 200,
+          "encoding": "none",
+          "bytes": 898
+        },
+        {
+          "path": "/assets/index-CJKcDWu1.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2297
+        },
+        {
+          "path": "/assets/index-B0srs0-j.js",
+          "type": "Script",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 70846
+        },
+        {
+          "path": "/assets/Resources-yNGlCAGD.js",
+          "type": "Script",
+          "status": 200,
+          "encoding": "none",
+          "bytes": 1222
+        },
+        {
+          "path": "/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1806
+        }
+      ],
+      "dashboard": {
+        "heading": "Text first. Always useful.",
+        "page": "Resources",
+        "status": "INSUFFICIENT DATA",
+        "transferred": "75.1 KB",
+        "reduction": "Insufficient data"
+      }
+    },
+    {
+      "label": "Impact",
+      "path": "/impact",
+      "medianBytes": 77164,
+      "samples": [
+        77164,
+        77164,
+        77164,
+        77164,
+        77164
+      ],
+      "requests": [
+        {
+          "path": "/impact",
+          "type": "Document",
+          "status": 200,
+          "encoding": "none",
+          "bytes": 898
+        },
+        {
+          "path": "/assets/index-CJKcDWu1.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2297
+        },
+        {
+          "path": "/assets/index-B0srs0-j.js",
+          "type": "Script",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 70846
+        },
+        {
+          "path": "/assets/Impact-DkoxxUyP.js",
+          "type": "Script",
+          "status": 200,
+          "encoding": "none",
+          "bytes": 1317
+        },
+        {
+          "path": "/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1806
+        }
+      ],
+      "dashboard": {
+        "heading": "Less transfer. More access.",
+        "page": "Impact",
+        "status": "INSUFFICIENT DATA",
+        "transferred": "75.2 KB",
+        "reduction": "Insufficient data"
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "pair": "Home -> Explore",
+      "reduction": 0.3124230285588353,
+      "pass": false
+    },
+    {
+      "pair": "Explore -> Resources",
+      "reduction": -0.22237249343285914,
+      "pass": false
+    },
+    {
+      "pair": "Resources -> Impact",
+      "reduction": -0.12326616408672747,
+      "pass": false
+    }
+  ],
+  "session": [
+    {
+      "heading": "Less weight.More web.",
+      "page": "Home",
+      "status": "INSUFFICIENT DATA",
+      "transferred": "75.1 KB",
+      "reduction": "Insufficient data"
+    },
+    {
+      "heading": "Cut the unnecessary.",
+      "page": "Explore",
+      "status": "FAIL",
+      "transferred": "76.4 KB",
+      "reduction": "-1.7%"
+    },
+    {
+      "heading": "Text first. Always useful.",
+      "page": "Resources",
+      "status": "FAIL",
+      "transferred": "77.8 KB",
+      "reduction": "-1.9%"
+    },
+    {
+      "heading": "Less transfer. More access.",
+      "page": "Impact",
+      "status": "FAIL",
+      "transferred": "79.4 KB",
+      "reduction": "-2.0%"
+    }
+  ]
+}
