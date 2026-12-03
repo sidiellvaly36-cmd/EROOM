@@ -1,5 +1,5 @@
-import { describe, expect, it } from 'vitest'
-import { calculateReduction, formatBytes } from './performance'
+import { afterEach, describe, expect, it, vi } from 'vitest'
+import { calculateReduction, formatBytes, measurePageResources, weightLimit } from './performance'
 import type { PageMeasurement } from '../types/performance'
 
 function measurement(bytes: number, reliable = true): PageMeasurement {
@@ -27,6 +27,28 @@ describe('calculateReduction', () => {
 
   it('reports insufficient data for missing reliable measurements', () => {
     expect(calculateReduction(measurement(300, false), measurement(200)).status).toBe('INSUFFICIENT DATA')
+  })
+})
+
+describe('measurePageResources', () => {
+  afterEach(() => vi.unstubAllGlobals())
+
+  it.each([
+    ['a full download', 70300, true],
+    ['a file revalidated from cache', 300, false],
+    ['a file read from cache', 0, false],
+  ])('reports whether %s is reliable', (_, transferSize, reliable) => {
+    const entry = { name: '/app.js', initiatorType: 'script', transferSize, encodedBodySize: 70000, decodedBodySize: 220000 }
+    vi.stubGlobal('performance', { getEntriesByType: (type: string) => (type === 'resource' ? [entry] : []) })
+    expect(measurePageResources('home').reliable).toBe(reliable)
+  })
+})
+
+describe('weightLimit', () => {
+  it('allows two thirds of the previous page, with a 14 KB minimum', () => {
+    expect(weightLimit(30_000)).toBe(20_000)
+    expect(weightLimit(21_000)).toBe(14_000)
+    expect(weightLimit(1_000)).toBe(14_000)
   })
 })
 

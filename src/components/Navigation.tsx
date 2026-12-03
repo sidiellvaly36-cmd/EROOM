@@ -1,35 +1,16 @@
-interface PageLink {
-  id: string
-  label: string
-  path: string
-}
-
-export default function Navigation({
-  pages,
-  activeId,
-  onNavigate,
-}: {
-  pages: PageLink[]
-  activeId: string
-  onNavigate: (path: string) => void
-}) {
+// Plain links: every other page is standalone HTML, loaded by full-page navigation.
+export default function Navigation() {
   return (
     <header className="nav">
       <div className="container nav-inner">
-        <button className="brand" onClick={() => onNavigate('/')} style={{ border: 0, background: 'transparent', cursor: 'pointer' }}>
+        <a className="brand" href="/">
           <span className="brand-mark" aria-hidden="true">e</span>EROOM
-        </button>
+        </a>
         <nav className="nav-links" aria-label="Primary navigation">
-          {pages.map((page) => (
-            <button
-              key={page.id}
-              type="button"
-              aria-current={activeId === page.id ? 'page' : undefined}
-              onClick={() => onNavigate(page.path)}
-            >
-              {page.label}
-            </button>
-          ))}
+          <a href="/" aria-current="page">Home</a>
+          <a href="/explore">Explore</a>
+          <a href="/resources">Resources</a>
+          <a href="/impact">Impact</a>
         </nav>
       </div>
     </header>

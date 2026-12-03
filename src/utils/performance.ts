@@ -11,6 +11,11 @@ function categoryFor(entry: PerformanceResourceTiming): keyof ResourceBreakdown 
   return 'other'
 }
 
+// A cached file reports 0 bytes, or only its headers when the server confirms it is unchanged.
+function isCached(entry: PerformanceResourceTiming): boolean {
+  return entry.transferSize === 0 || entry.transferSize < entry.encodedBodySize
+}
+
 export function measurePageResources(pageId: string): PageMeasurement {
   const entries = performance.getEntriesByType('resource') as PerformanceResourceTiming[]
   const navigation = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined
@@ -24,7 +29,7 @@ export function measurePageResources(pageId: string): PageMeasurement {
     const navigationTransfer = navigation.transferSize
     const navigationEncoded = navigation.encodedBodySize
     const navigationDecoded = navigation.decodedBodySize
-    if (!navigationTransfer) missingTransferSize = true
+    if (isCached(navigation)) missingTransferSize = true
     transferBytes += navigationTransfer
     encodedBytes += navigationEncoded
     decodedBytes += navigationDecoded
@@ -32,7 +37,7 @@ export function measurePageResources(pageId: string): PageMeasurement {
   }
 
   for (const entry of entries) {
-    if (entry.transferSize === 0) missingTransferSize = true
+    if (isCached(entry)) missingTransferSize = true
     transferBytes += entry.transferSize
     encodedBytes += entry.encodedBodySize
     decodedBytes += entry.decodedBodySize
@@ -65,6 +70,12 @@ export function calculateReduction(previous?: PageMeasurement, current?: PageMea
     status: percentage >= 33.333333 ? ('PASS' as const) : ('FAIL' as const),
     percentage,
   }
+}
+
+// Challenge rule: weight(N) <= max(14 KB, 2/3 * weight(N-1)).
+// 14 KB is read as 14,000 bytes, the stricter interpretation.
+export function weightLimit(previousBytes: number): number {
+  return Math.max(14_000, (previousBytes * 2) / 3)
 }
 
 export function formatBytes(bytes: number): string {

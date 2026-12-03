@@ -5,14 +5,14 @@
 .brand { text-decoration:none; font-weight:800; letter-spacing:-.02em; color:var(--forest); }
 .brand-mark { display:inline-grid; place-items:center; width:32px; height:32px; margin-right:.6rem; border-radius:50%; background:var(--accent); color:var(--forest); }
 .nav-links { display:flex; gap:.25rem; }
-.nav-links button { border:0; background:transparent; color:var(--secondary); cursor:pointer; border-radius:999px; padding:.55rem .8rem; }
-.nav-links button[aria-current="page"] { background:#edf6f0; color:var(--forest); font-weight:700; }
+.nav-links a { color:var(--secondary); text-decoration:none; border-radius:999px; padding:.55rem .8rem; }
+.nav-links a[aria-current="page"] { background:#edf6f0; color:var(--forest); font-weight:700; }
 .hero { display:grid; grid-template-columns:1.15fr .85fr; align-items:center; min-height:560px; gap:4rem; }
-.eyebrow { color:var(--primary); font-size:.78rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
+.eyebrow { color:var(--primary-text); font-size:.78rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
 h1 { margin:.8rem 0 1.2rem; max-width:760px; font-size:clamp(3rem,7vw,6.8rem); line-height:.92; letter-spacing:-.065em; color:var(--forest); }
 h2 { margin:.5rem 0 1rem; color:var(--forest); letter-spacing:-.04em; }
 h3 { color:var(--forest); }
-.hero h1 span { color:var(--primary); }
+.hero h1 span { color:var(--primary-text); }
 .lede { max-width:620px; color:var(--secondary); font-size:1.16rem; line-height:1.7; }
 .actions { display:flex; gap:.75rem; margin-top:2rem; }
 .button { border:1px solid var(--forest); border-radius:999px; padding:.85rem 1.1rem; background:var(--forest); color:white; cursor:pointer; text-decoration:none; }
@@ -35,31 +35,15 @@ h3 { color:var(--forest); }
 .metric:last-child { border-right:0; }
 .metric span { display:block; color:var(--secondary); font-size:.78rem; text-transform:uppercase; letter-spacing:.08em; }
 .metric strong { display:block; margin-top:.35rem; font-size:1.15rem; }
-.status { border-radius:999px; padding:.35rem .65rem; font-size:.78rem; font-weight:800; background:#eef3ef; color:var(--secondary); }
-.status.pass { background:#dff3e7; color:#17643f; }
-.status.fail { background:#fbe5e5; color:#9b2c2c; }
+.status { border-radius:999px; padding:.35rem .65rem; font-size:.78rem; font-weight:800; background:#eef3ef; color:#566359; }
 .method { padding:1rem 1.25rem; color:var(--secondary); line-height:1.55; border-top:1px solid var(--border); }
 .footer { display:flex; justify-content:space-between; padding:2rem max(1rem,calc((100% - 1120px)/2)); border-top:1px solid var(--border); color:var(--secondary); font-size:.86rem; }
-.explore-page, .resources-page, .impact-page { min-height:520px; padding:5rem 0; }
-.explore-grid { display:grid; grid-template-columns:2fr 1fr; gap:2rem; }
-.mini-map { border:1px solid var(--border); border-radius:1rem; padding:1.25rem; background:white; }
-.bar-list { display:grid; gap:.8rem; }
-.bar-row { display:grid; grid-template-columns:90px 1fr 50px; align-items:center; gap:.75rem; font-size:.85rem; }
-.bar { height:8px; background:#e9f0eb; border-radius:99px; overflow:hidden; }
-.bar i { display:block; height:100%; background:var(--primary); }
-.resource-list { max-width:760px; display:grid; gap:.4rem; }
-.resource-list article { border-bottom:1px solid var(--border); padding:.9rem 0; }
-.resource-list h2 { font-size:1.15rem; margin:0 0 .25rem; }
-.resource-list p { margin:0; color:var(--secondary); }
-.impact-grid { display:grid; grid-template-columns:1fr 1fr; gap:2rem; align-items:center; }
-.impact-meter { display:grid; grid-template-columns:repeat(4,1fr); gap:.5rem; align-items:end; height:220px; }
-.impact-meter i { display:block; background:var(--primary); border-radius:.5rem .5rem 0 0; }
 @media (max-width:760px) {
   .nav { height:auto; padding:.75rem 0; }
   .nav-inner { align-items:flex-start; gap:.75rem; }
   .nav-links { flex-wrap:wrap; justify-content:flex-end; }
-  .nav-links button { padding:.45rem .55rem; }
-  .hero,.explore-grid,.impact-grid { grid-template-columns:1fr; }
+  .nav-links a { padding:.45rem .55rem; }
+  .hero { grid-template-columns:1fr; }
   .hero { min-height:auto; padding:3.5rem 0; gap:2rem; }
   .eco-visual { min-height:260px; }
   .stats,.content-grid { grid-template-columns:1fr; }

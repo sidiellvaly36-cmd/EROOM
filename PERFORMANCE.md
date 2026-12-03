@@ -1,42 +1,26 @@
 # Performance measurement
 
-EROOM uses `PerformanceNavigationTiming` and `PerformanceResourceTiming`. The dashboard records:
-
-- navigation and resource transfer bytes
-- encoded body bytes
-- decoded body bytes
-- JavaScript, CSS, image, font and other resource groups
-- request count
-- measurement reliability
-
-A zero or unavailable `transferSize` is not converted into an exact measurement. Such cases produce INSUFFICIENT DATA.
-
-## Automated measurement
-
 ```powershell
 npm run build
 npm run measure
 ```
 
-`scripts/measure.mjs` serves `dist/` and loads each page 5 times in headless Chrome or Edge. Every load uses a new browser context, so nothing is cached. It records the bytes the browser received, prints the reduction for each page pair, and writes `measurements/latest.json`. Use `npm run measure -- --runs=10` to change the number of runs, and `CHROME_PATH` to choose a browser.
+Requires Node.js 22.18 or later, and Chrome or Edge. Set `CHROME_PATH` to choose a browser. Use `npm run measure -- --runs=10` to change the number of runs.
 
-Results depend on the server's compression and headers. Measure the deployed site separately before quoting figures for it.
+## Method
 
-## Dashboard limitations
+`scripts/measure.mjs` serves `dist/` and opens it in a headless browser. It counts the bytes received over the network, including response headers.
 
-The dashboard cannot currently confirm the challenge target:
+1. **Cold loads.** Each page is opened directly in a new browser context, so nothing is cached. The median of 5 runs is compared with the limit in `CHALLENGE_COMPLIANCE.md`.
+2. **One session.** A visitor follows the links from Home to Impact with a normal cache. Only newly transferred bytes count for each page.
+3. **Checks.** Routes are tested directly, with a trailing slash, after a refresh and with unknown addresses. All 16 navigation links are followed. Text must have a contrast of at least 4.5:1, and no page may overflow at 320 or 1280 px.
 
-- Using the navigation buttons, each page's total includes everything loaded earlier in the session. Totals only grow, so every comparison shows FAIL.
-- Opening or reloading a page directly clears the previous page's measurement, so the result is INSUFFICIENT DATA.
+The command exits with code 1 if any check or transition fails.
 
-Use `npm run measure` for page comparisons.
+## Limits
 
-## Manual cold-cache procedure
+Results depend on the server's compression and headers. The small pages are sensitive to both, so measure the deployed site separately before quoting figures for it.
 
-1. Open Chrome or Edge DevTools.
-2. Open a new incognito window and disable cache while DevTools stays open.
-3. Visit `/`, wait for the dashboard to settle, and copy its displayed transferred bytes.
-4. Repeat in a new incognito window for `/explore`, `/resources` and `/impact`.
-5. Record uncached runs in `CHALLENGE_COMPLIANCE.md`.
+## Home dashboard
 
-The latest results are in `CHALLENGE_COMPLIANCE.md`.
+The dashboard shows Home's own transfer, using the browser's timing APIs. On a return visit it shows CACHED VISIT, because cached files make the total too low to use as a baseline.

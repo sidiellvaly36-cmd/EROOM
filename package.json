@@ -9,7 +9,8 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "test": "vitest run",
-    "measure": "node scripts/measure.mjs"
+    "measure": "node scripts/measure.mjs",
+    "check": "npm run lint && npm test && npm run build && npm run measure"
   },
   "dependencies": {
     "react": "^19.3.1",

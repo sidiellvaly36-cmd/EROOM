@@ -1,20 +1,19 @@
 {
-  "measuredAt": "2026-12-03T20:05:16.248Z",
+  "measuredAt": "2026-12-03T21:02:56.467Z",
   "browser": "Chrome/158.0.8127.37",
   "node": "v25.8.1",
   "runs": 5,
-  "thresholdPercent": 33.333333333333336,
   "cold": [
     {
       "label": "Home",
       "path": "/",
-      "medianBytes": 77139,
+      "bytes": 73255,
       "samples": [
-        77139,
-        77139,
-        77139,
-        77139,
-        77139
+        73255,
+        73255,
+        73255,
+        73255,
+        73255
       ],
       "requests": [
         {
@@ -22,167 +21,76 @@
           "type": "Document",
           "status": 200,
           "encoding": "none",
-          "bytes": 898
+          "bytes": 994
         },
         {
-          "path": "/assets/index-CJKcDWu1.css",
+          "path": "/assets/index-ZGjMDSK5.css",
           "type": "Stylesheet",
           "status": 200,
           "encoding": "gzip",
-          "bytes": 2297
+          "bytes": 2016
         },
         {
-          "path": "/assets/index-B0srs0-j.js",
+          "path": "/assets/index-DzSvL1Aj.js",
           "type": "Script",
           "status": 200,
           "encoding": "gzip",
-          "bytes": 70846
-        },
-        {
-          "path": "/assets/Home-BP91dLrf.js",
-          "type": "Script",
-          "status": 200,
-          "encoding": "gzip",
-          "bytes": 1292
-        },
-        {
-          "path": "/favicon.svg",
-          "type": "Other",
-          "status": 200,
-          "encoding": "gzip",
-          "bytes": 1806
+          "bytes": 70245
         }
-      ],
-      "dashboard": {
-        "heading": "Less weight.More web.",
-        "page": "Home",
-        "status": "INSUFFICIENT DATA",
-        "transferred": "75.1 KB",
-        "reduction": "Insufficient data"
-      }
+      ]
     },
     {
       "label": "Explore",
       "path": "/explore",
-      "medianBytes": 76898,
+      "bytes": 2435,
       "samples": [
-        76898,
-        76898,
-        76898,
-        76898,
-        76898
+        2435,
+        2435,
+        2435,
+        2435,
+        2435
       ],
       "requests": [
         {
           "path": "/explore",
           "type": "Document",
           "status": 200,
-          "encoding": "none",
-          "bytes": 898
-        },
-        {
-          "path": "/assets/index-CJKcDWu1.css",
-          "type": "Stylesheet",
-          "status": 200,
           "encoding": "gzip",
-          "bytes": 2297
-        },
-        {
-          "path": "/assets/index-B0srs0-j.js",
-          "type": "Script",
-          "status": 200,
-          "encoding": "gzip",
-          "bytes": 70846
-        },
-        {
-          "path": "/assets/Explore-DVf8wBPo.js",
-          "type": "Script",
-          "status": 200,
-          "encoding": "gzip",
-          "bytes": 1051
-        },
-        {
-          "path": "/favicon.svg",
-          "type": "Other",
-          "status": 200,
-          "encoding": "gzip",
-          "bytes": 1806
+          "bytes": 2435
         }
-      ],
-      "dashboard": {
-        "heading": "Cut the unnecessary.",
-        "page": "Explore",
-        "status": "INSUFFICIENT DATA",
-        "transferred": "74.9 KB",
-        "reduction": "Insufficient data"
-      }
+      ]
     },
     {
       "label": "Resources",
       "path": "/resources",
-      "medianBytes": 77069,
+      "bytes": 1453,
       "samples": [
-        77069,
-        77069,
-        77069,
-        77069,
-        77069
+        1453,
+        1453,
+        1453,
+        1453,
+        1453
       ],
       "requests": [
         {
           "path": "/resources",
           "type": "Document",
           "status": 200,
-          "encoding": "none",
-          "bytes": 898
-        },
-        {
-          "path": "/assets/index-CJKcDWu1.css",
-          "type": "Stylesheet",
-          "status": 200,
           "encoding": "gzip",
-          "bytes": 2297
-        },
-        {
-          "path": "/assets/index-B0srs0-j.js",
-          "type": "Script",
-          "status": 200,
-          "encoding": "gzip",
-          "bytes": 70846
-        },
-        {
-          "path": "/assets/Resources-yNGlCAGD.js",
-          "type": "Script",
-          "status": 200,
-          "encoding": "none",
-          "bytes": 1222
-        },
-        {
-          "path": "/favicon.svg",
-          "type": "Other",
-          "status": 200,
-          "encoding": "gzip",
-          "bytes": 1806
+          "bytes": 1453
         }
-      ],
-      "dashboard": {
-        "heading": "Text first. Always useful.",
-        "page": "Resources",
-        "status": "INSUFFICIENT DATA",
-        "transferred": "75.1 KB",
-        "reduction": "Insufficient data"
-      }
+      ]
     },
     {
       "label": "Impact",
       "path": "/impact",
-      "medianBytes": 77164,
+      "bytes": 1188,
       "samples": [
-        77164,
-        77164,
-        77164,
-        77164,
-        77164
+        1188,
+        1188,
+        1188,
+        1188,
+        1188
       ],
       "requests": [
         {
@@ -190,91 +98,1187 @@
           "type": "Document",
           "status": 200,
           "encoding": "none",
-          "bytes": 898
-        },
-        {
-          "path": "/assets/index-CJKcDWu1.css",
-          "type": "Stylesheet",
-          "status": 200,
-          "encoding": "gzip",
-          "bytes": 2297
-        },
-        {
-          "path": "/assets/index-B0srs0-j.js",
-          "type": "Script",
-          "status": 200,
-          "encoding": "gzip",
-          "bytes": 70846
-        },
-        {
-          "path": "/assets/Impact-DkoxxUyP.js",
-          "type": "Script",
-          "status": 200,
-          "encoding": "none",
-          "bytes": 1317
-        },
-        {
-          "path": "/favicon.svg",
-          "type": "Other",
-          "status": 200,
-          "encoding": "gzip",
-          "bytes": 1806
+          "bytes": 1188
         }
-      ],
-      "dashboard": {
-        "heading": "Less transfer. More access.",
-        "page": "Impact",
-        "status": "INSUFFICIENT DATA",
-        "transferred": "75.2 KB",
-        "reduction": "Insufficient data"
-      }
+      ]
     }
   ],
-  "pairs": [
+  "coldPairs": [
     {
       "pair": "Home -> Explore",
-      "reduction": 0.3124230285588353,
-      "pass": false
+      "bytes": 2435,
+      "limit": 48836,
+      "status": "PASS",
+      "reduction": 96.67599481264078
     },
     {
       "pair": "Explore -> Resources",
-      "reduction": -0.22237249343285914,
-      "pass": false
+      "bytes": 1453,
+      "limit": 14000,
+      "status": "PASS",
+      "reduction": 40.328542094455855
     },
     {
       "pair": "Resources -> Impact",
-      "reduction": -0.12326616408672747,
-      "pass": false
+      "bytes": 1188,
+      "limit": 14000,
+      "status": "PASS",
+      "reduction": 18.2381280110117
     }
   ],
   "session": [
     {
-      "heading": "Less weight.More web.",
-      "page": "Home",
-      "status": "INSUFFICIENT DATA",
-      "transferred": "75.1 KB",
-      "reduction": "Insufficient data"
+      "label": "Home",
+      "bytes": 73255
     },
     {
-      "heading": "Cut the unnecessary.",
-      "page": "Explore",
-      "status": "FAIL",
-      "transferred": "76.4 KB",
-      "reduction": "-1.7%"
+      "label": "Explore",
+      "bytes": 2435
     },
     {
-      "heading": "Text first. Always useful.",
-      "page": "Resources",
-      "status": "FAIL",
-      "transferred": "77.8 KB",
-      "reduction": "-1.9%"
+      "label": "Resources",
+      "bytes": 1453
     },
     {
-      "heading": "Less transfer. More access.",
-      "page": "Impact",
-      "status": "FAIL",
-      "transferred": "79.4 KB",
-      "reduction": "-2.0%"
+      "label": "Impact",
+      "bytes": 1188
     }
-  ]
+  ],
+  "sessionPairs": [
+    {
+      "pair": "Home -> Explore",
+      "bytes": 2435,
+      "limit": 48836,
+      "status": "PASS",
+      "reduction": 96.67599481264078
+    },
+    {
+      "pair": "Explore -> Resources",
+      "bytes": 1453,
+      "limit": 14000,
+      "status": "PASS",
+      "reduction": 40.328542094455855
+    },
+    {
+      "pair": "Resources -> Impact",
+      "bytes": 1188,
+      "limit": 14000,
+      "status": "PASS",
+      "reduction": 18.2381280110117
+    }
+  ],
+  "routes": [
+    {
+      "url": "/",
+      "status": 200,
+      "page": "Less weight.More web.",
+      "afterRefresh": "Less weight.More web.",
+      "result": "PASS"
+    },
+    {
+      "url": "/explore",
+      "status": 200,
+      "page": "Cut the unnecessary.",
+      "afterRefresh": "Cut the unnecessary.",
+      "result": "PASS"
+    },
+    {
+      "url": "/explore/",
+      "status": 200,
+      "page": "Cut the unnecessary.",
+      "afterRefresh": "Cut the unnecessary.",
+      "result": "PASS"
+    },
+    {
+      "url": "/resources",
+      "status": 200,
+      "page": "Text first. Always useful.",
+      "afterRefresh": "Text first. Always useful.",
+      "result": "PASS"
+    },
+    {
+      "url": "/resources/",
+      "status": 200,
+      "page": "Text first. Always useful.",
+      "afterRefresh": "Text first. Always useful.",
+      "result": "PASS"
+    },
+    {
+      "url": "/impact",
+      "status": 200,
+      "page": "Less transfer. More access.",
+      "afterRefresh": "Less transfer. More access.",
+      "result": "PASS"
+    },
+    {
+      "url": "/impact/",
+      "status": 200,
+      "page": "Less transfer. More access.",
+      "afterRefresh": "Less transfer. More access.",
+      "result": "PASS"
+    },
+    {
+      "url": "/unknown",
+      "status": 404,
+      "page": "Page not found",
+      "afterRefresh": "Page not found",
+      "result": "PASS"
+    },
+    {
+      "url": "/unknown/",
+      "status": 404,
+      "page": "Page not found",
+      "afterRefresh": "Page not found",
+      "result": "PASS"
+    },
+    {
+      "url": "/explore/unknown",
+      "status": 404,
+      "page": "Page not found",
+      "afterRefresh": "Page not found",
+      "result": "PASS"
+    },
+    {
+      "url": "/unknown.html",
+      "status": 404,
+      "page": "Page not found",
+      "afterRefresh": "Page not found",
+      "result": "PASS"
+    },
+    {
+      "url": "/unknown.png",
+      "status": 404,
+      "page": "Page not found",
+      "afterRefresh": "Page not found",
+      "result": "PASS"
+    }
+  ],
+  "contrast": [
+    {
+      "page": "Home",
+      "text": "Skip to main content",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Home",
+      "text": "eEROOM",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.127907362820107
+    },
+    {
+      "page": "Home",
+      "text": "Home",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(237,246,240)",
+      "ratio": 11.01872505288797
+    },
+    {
+      "page": "Home",
+      "text": "Explore",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(255,255,255)",
+      "ratio": 4.849448066087349
+    },
+    {
+      "page": "Home",
+      "text": "Resources",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(255,255,255)",
+      "ratio": 4.849448066087349
+    },
+    {
+      "page": "Home",
+      "text": "Impact",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(255,255,255)",
+      "ratio": 4.849448066087349
+    },
+    {
+      "page": "Home",
+      "text": "Éco-conception · Nuit de l'Info 2026",
+      "heading": true,
+      "color": "rgb(30,127,82)",
+      "background": "rgb(247,250,247)",
+      "ratio": 4.740835762111523
+    },
+    {
+      "page": "Home",
+      "text": "Less weight.More web.",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Home",
+      "text": "More web.",
+      "heading": true,
+      "color": "rgb(30,127,82)",
+      "background": "rgb(247,250,247)",
+      "ratio": 4.740835762111523
+    },
+    {
+      "page": "Home",
+      "text": "EROOM demonstrates that useful digital e",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(247,250,247)",
+      "ratio": 4.621280390773699
+    },
+    {
+      "page": "Home",
+      "text": "Explore the method",
+      "heading": false,
+      "color": "rgb(255,255,255)",
+      "background": "rgb(18,61,43)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Home",
+      "text": "Discover EROOM",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Home",
+      "text": "4",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Home",
+      "text": "progressive experiences",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(247,250,247)",
+      "ratio": 4.621280390773699
+    },
+    {
+      "page": "Home",
+      "text": "33%",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Home",
+      "text": "minimum target reduction",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(247,250,247)",
+      "ratio": 4.621280390773699
+    },
+    {
+      "page": "Home",
+      "text": "0",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Home",
+      "text": "tracking scripts",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(247,250,247)",
+      "ratio": 4.621280390773699
+    },
+    {
+      "page": "Home",
+      "text": "The EROOM concept",
+      "heading": true,
+      "color": "rgb(30,127,82)",
+      "background": "rgb(247,250,247)",
+      "ratio": 4.740835762111523
+    },
+    {
+      "page": "Home",
+      "text": "Sustainable technology, deliberately des",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Home",
+      "text": "Measure first",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Home",
+      "text": "Use browser timing APIs and real transfe",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(255,255,255)",
+      "ratio": 4.859109677242343
+    },
+    {
+      "page": "Home",
+      "text": "Remove what is not useful",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Home",
+      "text": "Replace heavy dependencies and decorativ",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(255,255,255)",
+      "ratio": 4.859109677242343
+    },
+    {
+      "page": "Home",
+      "text": "Preserve the essential",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Home",
+      "text": "Keep useful content, keyboard access, re",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(255,255,255)",
+      "ratio": 4.859109677242343
+    },
+    {
+      "page": "Home",
+      "text": "Performance dashboard",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Home",
+      "text": "CACHED VISIT",
+      "heading": false,
+      "color": "rgb(86,99,89)",
+      "background": "rgb(238,243,239)",
+      "ratio": 5.625228236220486
+    },
+    {
+      "page": "Home",
+      "text": "Current page",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(255,255,255)",
+      "ratio": 4.859109677242343
+    },
+    {
+      "page": "Home",
+      "text": "Home",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Home",
+      "text": "Transferred",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(255,255,255)",
+      "ratio": 4.859109677242343
+    },
+    {
+      "page": "Home",
+      "text": "900 B",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Home",
+      "text": "Requests",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(255,255,255)",
+      "ratio": 4.859109677242343
+    },
+    {
+      "page": "Home",
+      "text": "3",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Home",
+      "text": "Reduction",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(255,255,255)",
+      "ratio": 4.859109677242343
+    },
+    {
+      "page": "Home",
+      "text": "Insufficient data",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Home",
+      "text": "JavaScript",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(255,255,255)",
+      "ratio": 4.859109677242343
+    },
+    {
+      "page": "Home",
+      "text": "300 B",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Home",
+      "text": "CSS",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(255,255,255)",
+      "ratio": 4.859109677242343
+    },
+    {
+      "page": "Home",
+      "text": "300 B",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Home",
+      "text": "Images",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(255,255,255)",
+      "ratio": 4.859109677242343
+    },
+    {
+      "page": "Home",
+      "text": "0 B",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Home",
+      "text": "Previous page",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(255,255,255)",
+      "ratio": 4.859109677242343
+    },
+    {
+      "page": "Home",
+      "text": "None",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Home",
+      "text": "Cold-cache measurements should use Perfo",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(255,255,255)",
+      "ratio": 4.859109677242343
+    },
+    {
+      "page": "Home",
+      "text": "PerformanceNavigationTiming",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(255,255,255)",
+      "ratio": 4.859109677242343
+    },
+    {
+      "page": "Home",
+      "text": "PerformanceResourceTiming",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(255,255,255)",
+      "ratio": 4.859109677242343
+    },
+    {
+      "page": "Home",
+      "text": "EROOM 2026",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(247,250,247)",
+      "ratio": 4.621280390773699
+    },
+    {
+      "page": "Home",
+      "text": "Less Weight. More Web.",
+      "heading": false,
+      "color": "rgb(102,117,107)",
+      "background": "rgb(247,250,247)",
+      "ratio": 4.621280390773699
+    },
+    {
+      "page": "Explore",
+      "text": "Skip to main content",
+      "heading": false,
+      "color": "rgb(86,99,89)",
+      "background": "rgb(255,255,255)",
+      "ratio": 6.316403918250929
+    },
+    {
+      "page": "Explore",
+      "text": "eEROOM",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Explore",
+      "text": "Home",
+      "heading": false,
+      "color": "rgb(86,99,89)",
+      "background": "rgb(255,255,255)",
+      "ratio": 6.316403918250929
+    },
+    {
+      "page": "Explore",
+      "text": "Explore",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(237,246,240)",
+      "ratio": 11.01872505288797
+    },
+    {
+      "page": "Explore",
+      "text": "Resources",
+      "heading": false,
+      "color": "rgb(86,99,89)",
+      "background": "rgb(255,255,255)",
+      "ratio": 6.316403918250929
+    },
+    {
+      "page": "Explore",
+      "text": "Impact",
+      "heading": false,
+      "color": "rgb(86,99,89)",
+      "background": "rgb(255,255,255)",
+      "ratio": 6.316403918250929
+    },
+    {
+      "page": "Explore",
+      "text": "Page 2 · Explore",
+      "heading": true,
+      "color": "rgb(29,107,70)",
+      "background": "rgb(247,250,247)",
+      "ratio": 6.157100880647852
+    },
+    {
+      "page": "Explore",
+      "text": "Cut the unnecessary.",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Explore",
+      "text": "The web becomes lighter when each reques",
+      "heading": false,
+      "color": "rgb(86,99,89)",
+      "background": "rgb(247,250,247)",
+      "ratio": 6.007247316176057
+    },
+    {
+      "page": "Explore",
+      "text": "Optimization sequence",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Explore",
+      "text": "Measure transferred resources",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Explore",
+      "text": "Load the production build with an empty ",
+      "heading": false,
+      "color": "rgb(86,99,89)",
+      "background": "rgb(255,255,255)",
+      "ratio": 6.316403918250929
+    },
+    {
+      "page": "Explore",
+      "text": "Remove unused code",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Explore",
+      "text": "Ask whether the page still works without",
+      "heading": false,
+      "color": "rgb(86,99,89)",
+      "background": "rgb(255,255,255)",
+      "ratio": 6.316403918250929
+    },
+    {
+      "page": "Explore",
+      "text": "Compress and defer assets",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Explore",
+      "text": "Serve text with gzip or Brotli, size ima",
+      "heading": false,
+      "color": "rgb(86,99,89)",
+      "background": "rgb(255,255,255)",
+      "ratio": 6.316403918250929
+    },
+    {
+      "page": "Explore",
+      "text": "Retest with a cold cache",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Explore",
+      "text": "Repeat the first measurement under the s",
+      "heading": false,
+      "color": "rgb(86,99,89)",
+      "background": "rgb(255,255,255)",
+      "ratio": 6.316403918250929
+    },
+    {
+      "page": "Explore",
+      "text": "Priorities",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Explore",
+      "text": "1. JavaScript",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Explore",
+      "text": "It must be downloaded, parsed and run.",
+      "heading": false,
+      "color": "rgb(86,99,89)",
+      "background": "rgb(255,255,255)",
+      "ratio": 6.316403918250929
+    },
+    {
+      "page": "Explore",
+      "text": "2. Images",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Explore",
+      "text": "Keep those that carry information.",
+      "heading": false,
+      "color": "rgb(86,99,89)",
+      "background": "rgb(255,255,255)",
+      "ratio": 6.316403918250929
+    },
+    {
+      "page": "Explore",
+      "text": "3. CSS",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Explore",
+      "text": "Ship only the rules the page uses.",
+      "heading": false,
+      "color": "rgb(86,99,89)",
+      "background": "rgb(255,255,255)",
+      "ratio": 6.316403918250929
+    },
+    {
+      "page": "Explore",
+      "text": "4. Fonts",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Explore",
+      "text": "System fonts need no download.",
+      "heading": false,
+      "color": "rgb(86,99,89)",
+      "background": "rgb(255,255,255)",
+      "ratio": 6.316403918250929
+    },
+    {
+      "page": "Explore",
+      "text": "Measure a page with Chrome DevTools",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Explore",
+      "text": "Open the page in an Incognito window and",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Explore",
+      "text": "F12",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Explore",
+      "text": "Select the Network panel and tick Disabl",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Explore",
+      "text": "Network",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Explore",
+      "text": "Disable cache",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Explore",
+      "text": "Reload the page and wait for requests to",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Explore",
+      "text": "Read “transferred” at the bottom of the ",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(255,255,255)",
+      "ratio": 15.923560744863059
+    },
+    {
+      "page": "Explore",
+      "text": "“Resources”, next to it, is the size aft",
+      "heading": false,
+      "color": "rgb(86,99,89)",
+      "background": "rgb(255,255,255)",
+      "ratio": 6.316403918250929
+    },
+    {
+      "page": "Explore",
+      "text": "Network panel documentation",
+      "heading": false,
+      "color": "rgb(29,107,70)",
+      "background": "rgb(255,255,255)",
+      "ratio": 6.473969537239966
+    },
+    {
+      "page": "Explore",
+      "text": "EROOM 2026",
+      "heading": false,
+      "color": "rgb(86,99,89)",
+      "background": "rgb(247,250,247)",
+      "ratio": 6.007247316176057
+    },
+    {
+      "page": "Explore",
+      "text": "Less Weight. More Web.",
+      "heading": false,
+      "color": "rgb(86,99,89)",
+      "background": "rgb(247,250,247)",
+      "ratio": 6.007247316176057
+    },
+    {
+      "page": "Resources",
+      "text": "Skip to main content",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Resources",
+      "text": "EROOM",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Resources",
+      "text": "Home",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Resources",
+      "text": "Explore",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Resources",
+      "text": "Resources",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Resources",
+      "text": "Impact",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(255,255,255)",
+      "ratio": 12.15206993214068
+    },
+    {
+      "page": "Resources",
+      "text": "Page 3 · Resources",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(247,250,247)",
+      "ratio": 15.144181529010464
+    },
+    {
+      "page": "Resources",
+      "text": "Text first. Always useful.",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Resources",
+      "text": "Browser APIs",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Resources",
+      "text": "Observe navigation and resource timing w",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(247,250,247)",
+      "ratio": 15.144181529010464
+    },
+    {
+      "page": "Resources",
+      "text": "Semantic HTML",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Resources",
+      "text": "Use native structure instead of a render",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(247,250,247)",
+      "ratio": 15.144181529010464
+    },
+    {
+      "page": "Resources",
+      "text": "CSS only",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Resources",
+      "text": "Use layout and visualization primitives ",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(247,250,247)",
+      "ratio": 15.144181529010464
+    },
+    {
+      "page": "Resources",
+      "text": "Cold cache",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Resources",
+      "text": "Compare cold loads and report cached or ",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(247,250,247)",
+      "ratio": 15.144181529010464
+    },
+    {
+      "page": "Resources",
+      "text": "References",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Resources",
+      "text": "Web Sustainability Guidelines (W3C)",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(247,250,247)",
+      "ratio": 15.144181529010464
+    },
+    {
+      "page": "Resources",
+      "text": "Web Sustainability Guidelines",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Resources",
+      "text": "Référentiel général d'écoconception (Fre",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(247,250,247)",
+      "ratio": 15.144181529010464
+    },
+    {
+      "page": "Resources",
+      "text": "Référentiel général d'écoconception",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Resources",
+      "text": "WCAG 2.2 quick reference (W3C)",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(247,250,247)",
+      "ratio": 15.144181529010464
+    },
+    {
+      "page": "Resources",
+      "text": "WCAG 2.2 quick reference",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Resources",
+      "text": "HTML and accessibility (MDN)",
+      "heading": false,
+      "color": "rgb(23,37,29)",
+      "background": "rgb(247,250,247)",
+      "ratio": 15.144181529010464
+    },
+    {
+      "page": "Resources",
+      "text": "HTML and accessibility",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Impact",
+      "text": "Skip to main content",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Impact",
+      "text": "Home",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Impact",
+      "text": "Explore",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Impact",
+      "text": "Resources",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Impact",
+      "text": "Impact",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Impact",
+      "text": "Page 4 · Impact",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Impact",
+      "text": "Less transfer. More access.",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Impact",
+      "text": "A lighter page can load faster, consume ",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Impact",
+      "text": "Impact is claimed only after a reproduci",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Not found",
+      "text": "Home",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Not found",
+      "text": "Explore",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Not found",
+      "text": "Resources",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Not found",
+      "text": "Impact",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Not found",
+      "text": "Page not found",
+      "heading": true,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    },
+    {
+      "page": "Not found",
+      "text": "This address does not exist. Choose a pa",
+      "heading": false,
+      "color": "rgb(18,61,43)",
+      "background": "rgb(247,250,247)",
+      "ratio": 11.557286460877629
+    }
+  ],
+  "linksChecked": 16,
+  "problems": []
 }

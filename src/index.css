@@ -1,6 +1,7 @@
 :root {
   --forest: #123d2b;
   --primary: #218c5a;
+  --primary-text: #1e7f52;
   --accent: #6bcb91;
   --background: #f7faf7;
   --surface: #ffffff;
@@ -27,4 +28,3 @@ img { max-width: 100%; height: auto; }
   border-radius: 0 0 .5rem .5rem;
 }
 .skip-link:focus { top: 0; }
-.loading { padding: 4rem; text-align: center; }

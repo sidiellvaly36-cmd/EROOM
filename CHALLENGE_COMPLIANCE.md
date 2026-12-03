@@ -2,26 +2,27 @@
 
 ## Status
 
-**Not compliant.** All three page pairs fail the threshold in cold-cache measurements of the production build.
+**All three transitions pass** in local measurements of the production build. The deployed site has not been measured.
 
 ## Rule
 
-For every adjacent pair:
+`weight(N) <= max(14 KB, 2/3 × weight(N-1))`
 
-`reduction = (previous transferBytes - current transferBytes) / previous transferBytes * 100`
-
-The challenge threshold is `33.333333%`.
+14 KB is read as 14,000 bytes, the stricter interpretation.
 
 ## Results
 
-Measured on 2026-12-03 with Chrome 158, 5 cold loads per page, against `vite preview` (gzip). All 5 runs of each page gave the same byte count. Bytes include response headers and the favicon.
+Measured on 2026-12-03 with Chrome 158, 5 cold loads per page. Home is the baseline, at 73,255 B.
+
+| Transition | Weight | Limit | Result | Reduction |
+|---|---:|---:|---|---:|
+| Home → Explore | 2,435 B | 48,836 B | PASS | 96.68% |
+| Explore → Resources | 1,453 B | 14,000 B | PASS | 40.33% |
+| Resources → Impact | 1,188 B | 14,000 B | PASS | 18.24% |
 
 Reproduce with `npm run build`, then `npm run measure`. Raw data is in `measurements/latest.json`.
 
-| Pair | Previous bytes | Current bytes | Reduction | Status |
-|---|---:|---:|---:|---|
-| Home → Explore | 77,139 | 76,898 | 0.31% | FAIL |
-| Explore → Resources | 76,898 | 77,069 | -0.22% | FAIL |
-| Resources → Impact | 77,069 | 77,164 | -0.12% | FAIL |
+## How to read these results
 
-A negative reduction means the page is heavier than the one before it. The cause is analysed in `OPTIMIZATION_REPORT.md`.
+- Resources and Impact pass because they are under the 14 KB minimum. Impact would not pass a rule requiring a one-third reduction at every step.
+- The passes do not depend on the content added to Explore and Resources. Both pages, and Impact, were already under 14 KB without it.

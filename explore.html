@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123d2b">
+<meta name="description" content="The EROOM method: measure, remove, compress and retest.">
+<title>Explore — EROOM</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2 2'><circle cx='1' cy='1' r='1' fill='%23218c5a'/></svg>">
+<style>
+* { box-sizing: border-box }
+body { margin: 0; font: 1rem/1.65 Inter, system-ui, sans-serif; color: #17251d; background: #f7faf7 }
+header, main, footer { padding: 1rem max(1rem, 50vw - 560px) }
+header, footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem; background: #fff; border-bottom: 1px solid #dfe8e1 }
+footer { background: none; border: 0; border-top: 1px solid #dfe8e1; font-size: .86rem; color: #566359 }
+header a { color: #566359; text-decoration: none; padding: .55rem .8rem; border-radius: 2rem; display: inline-block }
+header a[aria-current] { background: #edf6f0; color: #123d2b; font-weight: 700 }
+header .brand { padding: 0; color: #123d2b; font-weight: 800 }
+.brand span { display: inline-grid; place-items: center; width: 2rem; height: 2rem; margin-right: .6rem; border-radius: 50%; background: #6bcb91 }
+header .skip { position: absolute; top: -5rem; background: #fff }
+header .skip:focus { top: 0 }
+:focus-visible { outline: 3px solid #1d6b46; outline-offset: 3px }
+main { padding-block: 4rem }
+.eyebrow { color: #1d6b46; font-size: .78rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase }
+h1, h2, h3 { color: #123d2b; letter-spacing: -.04em; line-height: 1.2 }
+h1 { margin: .8rem 0 1.2rem; font-size: clamp(2.8rem, 6vw, 5.5rem); line-height: .95; letter-spacing: -.06em }
+h2 { margin-top: 0 }
+h3 { margin: 0 }
+.lede { max-width: 620px; font-size: 1.16rem }
+p { color: #566359 }
+.grid { display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; align-items: start; margin-top: 2rem }
+.card { padding: 1.5rem; background: #fff; border: 1px solid #dfe8e1; border-radius: 1rem }
+.guide { margin-top: 2rem }
+main a { color: #1d6b46 }
+li p { margin: .2rem 0 1rem }
+dt { font-weight: 700 }
+dd { margin: 0 0 1rem; color: #566359 }
+@media (max-width: 760px) { .grid { grid-template-columns: 1fr } }
+</style>
+</head>
+<body>
+<header>
+<a class="skip" href="#main">Skip to main content</a>
+<a class="brand" href="/"><span aria-hidden="true">e</span>EROOM</a>
+<nav aria-label="Primary navigation">
+<a href="/">Home</a>
+<a href="/explore" aria-current="page">Explore</a>
+<a href="/resources">Resources</a>
+<a href="/impact">Impact</a>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<p class="eyebrow">Page 2 · Explore</p>
+<h1>Cut the unnecessary.</h1>
+<p class="lede">The web becomes lighter when each request has a clear purpose. Start with structure, then remove dependencies, fonts and decorative media before optimizing the rest.</p>
+<div class="grid">
+<section class="card">
+<h2>Optimization sequence</h2>
+<ol>
+<li><h3>Measure transferred resources</h3><p>Load the production build with an empty cache and list what each request costs. The largest file is the first candidate.</p></li>
+<li><h3>Remove unused code</h3><p>Ask whether the page still works without a script, stylesheet or dependency. If it does, delete it.</p></li>
+<li><h3>Compress and defer assets</h3><p>Serve text with gzip or Brotli, size images for their place on screen, and load the rest only when needed.</p></li>
+<li><h3>Retest with a cold cache</h3><p>Repeat the first measurement under the same conditions. Keep the change only if the numbers improve.</p></li>
+</ol>
+</section>
+<aside class="card">
+<h2>Priorities</h2>
+<dl>
+<dt>1. JavaScript</dt><dd>It must be downloaded, parsed and run.</dd>
+<dt>2. Images</dt><dd>Keep those that carry information.</dd>
+<dt>3. CSS</dt><dd>Ship only the rules the page uses.</dd>
+<dt>4. Fonts</dt><dd>System fonts need no download.</dd>
+</dl>
+</aside>
+</div>
+<section class="card guide">
+<h2>Measure a page with Chrome DevTools</h2>
+<ol>
+<li>Open the page in an Incognito window and press <kbd>F12</kbd>.</li>
+<li>Select the <b>Network</b> panel and tick <b>Disable cache</b>.</li>
+<li>Reload the page and wait for requests to stop.</li>
+<li>Read “transferred” at the bottom of the panel. That is the page's weight on the network.</li>
+</ol>
+<p>“Resources”, next to it, is the size after decompression. <a href="https://developer.chrome.com/docs/devtools/network">Network panel documentation</a></p>
+</section>
+</main>
+<footer><span>EROOM 2026</span><span>Less Weight. More Web.</span></footer>
+</body>
+</html>
