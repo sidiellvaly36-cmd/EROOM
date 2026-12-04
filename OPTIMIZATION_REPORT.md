@@ -4,12 +4,12 @@
 
 | Page | Original React app | Current site |
 |---|---:|---:|
-| Home | 77,139 | 8,757 |
-| Explore | 76,898 | 7,720 |
-| Resources | 77,069 | 7,518 |
-| Impact | 77,164 | 7,399 |
-| Lab | none | 9,185 |
-| Challenge | none | 8,666 |
+| Home | 77,139 | 9,786 |
+| Explore | 76,898 | 8,592 |
+| Resources | 77,069 | 8,351 |
+| Impact | 77,164 | 8,296 |
+| Lab | none | 10,082 |
+| Challenge | none | 10,834 |
 
 Measured with `npm run measure` on 2026-12-03. The original version is Git commit `e11048a`.
 
