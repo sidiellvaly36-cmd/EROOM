@@ -5,6 +5,9 @@ import { defineConfig } from 'vitest/config'
 import { ORIGINAL_BYTES, ORIGINAL_HOME_BYTES, stages } from './src/stages.ts'
 import { kilobytes } from './src/kilobytes.ts'
 
+// GitHub Pages serves the site from /EROOM/. Everywhere else it is served from the root.
+const base = process.env.GITHUB_ACTIONS ? '/EROOM/' : '/'
+
 // Impact's table: each page's original and current weight, from the recorded measurements.
 function report(weights: Record<string, number>): string {
   return stages.map(([label, path]) => {
@@ -78,6 +81,8 @@ function journey(): Plugin {
           .replace('{{originalBytes}}', ORIGINAL_HOME_BYTES.toLocaleString('en'))
           .replace('</title>', '</title>\n<script>if (localStorage.still || matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.dataset.still = ""</script>\n<link rel="stylesheet" href="/src/mission.css">\n<script type="module" src="/src/journey.ts"></script>')
           .replace(/<\/body>|$/, (end) => bar + end)
+          // Vite adds the base to files, but not to links between pages.
+          .replace(/(<a [^>]*?href=")\//g, `$1${base}`)
       },
     },
   }
@@ -113,6 +118,7 @@ function routes(): Plugin {
 
 // https://vite.dev/config/
 export default defineConfig({
+  base,
   appType: 'mpa',
   plugins: [journey(), routes()],
   build: {
