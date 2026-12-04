@@ -1,5 +1,6 @@
-html { padding-bottom: 5.5rem; scroll-padding-bottom: 5.5rem }
-#journey { position: fixed; inset: auto 0 0; z-index: 30; display: flex; flex-wrap: wrap; justify-content: center; gap: .1rem 1.5rem; padding: .6rem 1rem; font: .85rem/1.5 system-ui, sans-serif; color: #9aa6b2; background: #0b1020; border-top: 2px solid #b7f34a }
-#journey b { color: #f5f7f2; font-variant-numeric: tabular-nums }
-#journey[data-rule^=PASS] span:last-child b { color: #b7f34a }
-#journey[data-rule=FAIL] span:last-child b { color: #ff9a85 }
+html { padding-bottom: 8.5rem; scroll-padding-bottom: 8.5rem }
+#journey { position: fixed; inset: auto .75rem .6rem; z-index: 30; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .1rem 1.5rem; max-width: 66rem; margin: auto; padding: .6rem 1rem; border: 1px solid #fff; border-radius: 1.5rem; font: .85rem/1.5 system-ui, sans-serif; color: var(--muted); background: #ffffffe0; box-shadow: 0 .8rem 2.5rem -.8rem #0284c780; backdrop-filter: blur(14px) saturate(1.5) }
+#journey button { margin: 0; padding: 0 .7rem; min-height: 24px; box-shadow: none; background: var(--sky); font: inherit }
+#journey b { color: var(--ink); font-variant-numeric: tabular-nums }
+#journey[data-rule^=PASS] span:last-of-type b { color: var(--deep) }
+#journey[data-rule=FAIL] span:last-of-type b { color: #b91c1c }

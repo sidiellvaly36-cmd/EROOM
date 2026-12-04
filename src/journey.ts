@@ -1,3 +1,4 @@
+import './motion.ts'
 import { record, sessionTotal, verdict } from './journey-log.ts'
 import { kilobytes } from './kilobytes.ts'
 import { downloadedBytes, HEADERS } from './utils/performance.ts'

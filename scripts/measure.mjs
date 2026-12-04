@@ -4,7 +4,7 @@
 // Requires Node.js 22.18 or later. Exits with code 1 if any check fails.
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { readPage, root, start, total, withColdPage } from './browser.mjs'
+import { readContrast, readPage, root, showAll, start, total, withColdPage } from './browser.mjs'
 import { stages as pages } from '../src/stages.ts'
 import { calculateReduction, weightLimit } from '../src/utils/performance.ts'
 
@@ -12,36 +12,6 @@ const runs = Number(process.argv.find((arg) => arg.startsWith('--runs='))?.slice
 if (!Number.isInteger(runs) || runs < 1) throw new Error('--runs must be a positive integer')
 
 const screenshots = process.argv.find((arg) => arg.startsWith('--screenshots='))?.slice(14)
-
-// Runs in the page. Contrast (WCAG) of all visible text against the colours rendered behind it.
-function readContrast() {
-  const parse = (color) => { const [r, g, b, a = 1] = color.match(/[\d.]+/g).map(Number); return [r, g, b, a] }
-  const blend = (top, under) => [0, 1, 2].map((i) => top[i] * top[3] + under[i] * (1 - top[3]))
-  const luminance = (rgb) => rgb
-    .map((value) => value / 255)
-    .map((value) => (value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4))
-    .reduce((sum, value, i) => sum + value * [0.2126, 0.7152, 0.0722][i], 0)
-  const backgroundOf = (element) => {
-    const color = parse(getComputedStyle(element).backgroundColor)
-    if (color[3] === 1) return color.slice(0, 3)
-    return blend(color, element.parentElement ? backgroundOf(element.parentElement) : [255, 255, 255])
-  }
-  return [...document.querySelectorAll('body, body *')]
-    .filter((element) => !element.closest('script, style, [aria-hidden=true]'))
-    .filter((element) => [...element.childNodes].some((node) => node.nodeType === 3 && node.data.trim()))
-    .map((element) => {
-      const background = backgroundOf(element)
-      const color = blend(parse(getComputedStyle(element).color), background)
-      const [light, dark] = [luminance(color), luminance(background)].sort((a, b) => b - a)
-      return {
-        text: element.textContent.trim().slice(0, 40),
-        heading: element.matches('.eyebrow, h1, h1 *, h2, h3'),
-        color: `rgb(${color.map(Math.round)})`,
-        background: `rgb(${background.map(Math.round)})`,
-        ratio: (light + 0.05) / (dark + 0.05),
-      }
-    })
-}
 
 const median = (values) => {
   const sorted = [...values].sort((a, b) => a - b)
@@ -122,7 +92,7 @@ try {
     }
     for (const [label, path] of [...pages, ['Not found', '/unknown']]) {
       await open(base + path)
-      for (const item of await evaluate(`(${readContrast})()`)) {
+      for (const item of await evaluate(readContrast)) {
         contrast.push({ page: label, ...item })
         if (item.ratio < 4.5) problems.push(`${label}: contrast ${item.ratio.toFixed(2)}:1 for "${item.text}"`)
       }
@@ -134,6 +104,7 @@ try {
         const contentWidth = await evaluate('document.documentElement.scrollWidth')
         if (contentWidth > width) problems.push(`${label} is ${contentWidth}px wide on a ${width}px screen`)
         if (screenshots) {
+          await evaluate(showAll)
           const { data } = await command('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true })
           mkdirSync(screenshots, { recursive: true })
           writeFileSync(join(screenshots, `${label}-${width}.png`), Buffer.from(data, 'base64'))

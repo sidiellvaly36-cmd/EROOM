@@ -2,46 +2,39 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#123d2b">
-<meta name="description" content="The EROOM method: measure, remove, compress and retest.">
+<meta name="viewport" content="width=device-width">
+<meta name="description" content="What makes web pages heavy, shown on a real page.">
 <title>Explore — EROOM</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2 2'><circle cx='1' cy='1' r='1' fill='%23218c5a'/></svg>">
+<link rel="icon" href="data:,">
 <style>
-* { box-sizing: border-box }
-body { margin: 0; font: 1rem/1.65 Inter, system-ui, sans-serif; color: #17251d; background: #f7faf7 }
-header, main, footer { padding: 1rem max(1rem, 50vw - 560px) }
-header, footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem; background: #fff; border-bottom: 1px solid #dfe8e1 }
-footer { background: none; border: 0; border-top: 1px solid #dfe8e1; font-size: .86rem; color: #566359 }
-header a { color: #566359; text-decoration: none; padding: .55rem .8rem; border-radius: 2rem; display: inline-block }
-header a[aria-current] { background: #edf6f0; color: #123d2b; font-weight: 700 }
-header .brand { padding: 0; color: #123d2b; font-weight: 800 }
-.brand span { display: inline-grid; place-items: center; width: 2rem; height: 2rem; margin-right: .6rem; border-radius: 50%; background: #6bcb91 }
-header .skip { position: absolute; top: -5rem; background: #fff }
-header .skip:focus { top: 0 }
-:focus-visible { outline: 3px solid #1d6b46; outline-offset: 3px }
-main { padding-block: 4rem }
-.eyebrow { color: #1d6b46; font-size: .78rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase }
-h1, h2, h3 { color: #123d2b; letter-spacing: -.04em; line-height: 1.2 }
-h1 { margin: .8rem 0 1.2rem; font-size: clamp(2.8rem, 6vw, 5.5rem); line-height: .95; letter-spacing: -.06em }
-h2 { margin-top: 0 }
-h3 { margin: 0 }
-.lede { max-width: 620px; font-size: 1.16rem }
-p { color: #566359 }
-.grid { display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; align-items: start; margin-top: 2rem }
-.card { padding: 1.5rem; background: #fff; border: 1px solid #dfe8e1; border-radius: 1rem }
-.guide { margin-top: 2rem }
-main a { color: #1d6b46 }
-li p { margin: .2rem 0 1rem }
-dt { font-weight: 700 }
-dd { margin: 0 0 1rem; color: #566359 }
-@media (max-width: 760px) { .grid { grid-template-columns: 1fr } }
+.strip { display: flex; gap: 3px; height: clamp(7rem, 20vw, 14rem); margin: 2rem 0 1rem }
+main .scene i { animation: open 1.6s .3s var(--ease) backwards }
+@keyframes open { from { translate: 0 0 calc(var(--n) * -1.4rem) } }
+.strip i { border-radius: .5rem; background: var(--sky); transform-origin: 0; animation: grow 1.2s var(--ease) backwards }
+.strip i + i { animation-delay: .5s }
+.strip i:first-child { flex: 1; border-radius: 1.2rem .5rem .5rem 1.2rem; background: linear-gradient(120deg, var(--sky), var(--cyan) 40%, var(--blue)) }
+.parts { display: flex; flex-wrap: wrap; gap: .5rem 3rem }
+.parts b { display: block; font: 300 2.2rem/1.1 var(--display) }
+.parts div:first-child b { color: var(--deep) }
+.cause { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1.5rem 5rem; align-items: center; margin-top: 1.5rem }
+.cause h3, dt { font: 600 1.6rem/1.2 var(--display); color: var(--ink) }
+.photo { width: 12.5rem; height: 9.375rem; border: 1px solid var(--blue) }
+.photo i { display: block; width: 20%; height: 20%; background: var(--blue); transform-origin: 0 0; animation: crop 1.6s .5s var(--ease) backwards }
+@keyframes crop { from { scale: 5 } }
+.letters { color: var(--ink); font: 700 5rem/1 var(--display) }
+.letters span { display: inline-block; margin-right: .15em; animation: rise .9s .3s var(--ease) backwards }
+.letters span + span { animation-delay: .45s }
+.letters span + span + span { animation-delay: .6s }
+.letters span + span + span + span { animation-delay: .75s }
+.chain, .chain ul { margin: 0; padding-left: 1.5rem; list-style: "↳ "; color: var(--ink) }
+.more { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem 3rem; margin-top: 1.5rem }
+li { margin: .4rem 0 }
 </style>
 </head>
 <body>
-<header>
 <a class="skip" href="#main">Skip to main content</a>
-<a class="brand" href="/"><span aria-hidden="true">e</span>EROOM</a>
+<header>
+<a class="brand" href="/">EROOM</a>
 <nav aria-label="Primary navigation">
 <a href="/">Home</a>
 <a href="/explore" aria-current="page">Explore</a>
@@ -52,30 +45,46 @@ dd { margin: 0 0 1rem; color: #566359 }
 </nav>
 </header>
 <main id="main" tabindex="-1">
-<p class="eyebrow">Page 2 · Explore</p>
-<h1>Cut the unnecessary.</h1>
-<p class="lede">The web becomes lighter when each request has a clear purpose. Start with structure, then remove dependencies, fonts and decorative media before optimizing the rest.</p>
-<div class="grid">
-<section class="card">
-<h2>Optimization sequence</h2>
-<ol>
-<li><h3>Measure transferred resources</h3><p>Load the production build with an empty cache and list what each request costs. The largest file is the first candidate.</p></li>
-<li><h3>Remove unused code</h3><p>Ask whether the page still works without a script, stylesheet or dependency. If it does, delete it.</p></li>
-<li><h3>Compress and defer assets</h3><p>Serve text with gzip or Brotli, size images for their place on screen, and load the rest only when needed.</p></li>
-<li><h3>Retest with a cold cache</h3><p>Repeat the first measurement under the same conditions. Keep the change only if the numbers improve.</p></li>
-</ol>
-</section>
-<aside class="card">
-<h2>Priorities</h2>
-<dl>
-<dt>1. JavaScript</dt><dd>It must be downloaded, parsed and run.</dd>
-<dt>2. Images</dt><dd>Keep those that carry information.</dd>
-<dt>3. CSS</dt><dd>Ship only the rules the page uses.</dd>
-<dt>4. Fonts</dt><dd>System fonts need no download.</dd>
-</dl>
-</aside>
+<div class="hero">
+<div>
+<h1>Find the weight.</h1>
+<p>Before a page appears, every part of it has to travel to your device. Most of that weight is invisible, so let's open a real page and look inside.</p>
 </div>
-<section class="card guide">
+<div class="view" aria-hidden="true"><div class="scene"><i style="--n:0;--h:11.54;--z:0rem"></i><i style="--n:1;--h:0.37;--z:13.2rem;--c:#fff"></i><i style="--n:2;--h:0.29;--z:15rem;--c:#fff"></i><i style="--n:3;--h:0.14;--z:16.8rem;--c:#fff"></i></div></div>
+</div>
+<section class="glass">
+<h2>Inside a heavy page</h2>
+<p>This was our own first Home page. It weighed 77.1 KB, and its text and layout needed very little of that.</p>
+<div class="strip" aria-hidden="true"><i></i><i style="width:3%"></i><i style="width:2.3%"></i><i style="width:1.2%"></i></div>
+<dl class="parts">
+<div><dt>JavaScript</dt><dd><b>93.5%</b>72.1 KB</dd></div>
+<div><dt>CSS</dt><dd><b>3.0%</b>2.3 KB</dd></div>
+<div><dt>Icon</dt><dd><b>2.3%</b>1.8 KB</dd></div>
+<div><dt>HTML</dt><dd><b>1.2%</b>0.9 KB</dd></div>
+</dl>
+<small>Drawn to scale from a first visit measured in Chrome. Most of the JavaScript was a framework the page could do without.</small>
+</section>
+<section>
+<h2>Where weight comes from</h2>
+<div class="cause glass">
+<div><h3>Images larger than their space</h3><p>A 4000 × 3000 photo shown at 800 × 600 sends 25 times more pixels than the page displays. Older formats such as PNG make photos heavier still.</p></div>
+<div><div class="photo" role="img" aria-label="A large outline with a small filled corner, one twenty-fifth of its area"><i></i></div><small>Outline: pixels sent. Blue: pixels shown.</small></div>
+</div>
+<div class="cause glass">
+<div><h3>Fonts you already have</h3><p>With web fonts, each weight can be one more file to download. These letters use a font from your device, so they cost nothing.</p></div>
+<div class="letters" aria-hidden="true"><span>A</span><span style="font-weight:500">A</span><span style="font-weight:400">A</span><span style="font-weight:300">A</span></div>
+</div>
+<div class="cause glass">
+<div><h3>Third-party scripts</h3><p>One line of code can start a chain of downloads that you did not choose. Each link in the chain can add another.</p></div>
+<div><ul class="chain"><li>Share button<ul><li>Its script<ul><li>Its font</li><li>Its tracker</li></ul></li></ul></li></ul><small>Illustration, not a measurement.</small></div>
+</div>
+<dl class="more glass">
+<div><dt>Unused CSS</dt><dd>Styles for other pages still travel with this one.</dd></div>
+<div><dt>Extra requests</dt><dd>Every file brings its own headers, even a tiny one.</dd></div>
+<div><dt>Video</dt><dd>A background video can outweigh everything else on the page.</dd></div>
+</dl>
+</section>
+<section class="glass">
 <h2>Measure a page with Chrome DevTools</h2>
 <ol>
 <li>Open the page in an Incognito window and press <kbd>F12</kbd>.</li>
@@ -83,9 +92,8 @@ dd { margin: 0 0 1rem; color: #566359 }
 <li>Reload the page and wait for requests to stop.</li>
 <li>Read “transferred” at the bottom of the panel. That is the page's weight on the network.</li>
 </ol>
-<p>“Resources”, next to it, is the size after decompression. <a href="https://developer.chrome.com/docs/devtools/network">Network panel documentation</a></p>
+<p>Remove what the page does not need, compress the rest, then measure again. “Resources”, next to “transferred”, is the size after decompression. <a href="https://developer.chrome.com/docs/devtools/network">Network panel documentation</a></p>
 </section>
 </main>
-<footer><span>EROOM 2026</span><span>Less Weight. More Web.</span></footer>
 </body>
 </html>

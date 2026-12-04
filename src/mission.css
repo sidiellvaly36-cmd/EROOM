@@ -1,15 +1,83 @@
-:root { --navy: #0b1020; --surface: #121a2b; --lime: #b7f34a; --white: #f5f7f2; --muted: #9aa6b2; --display: Bahnschrift, "DIN Alternate", "Avenir Next Condensed", system-ui, sans-serif; color-scheme: dark }
+@import './journey.css';
+/* --deep is a darker --blue for text: --blue on white is below the 4.5:1 contrast minimum. */
+:root { --ice: #eaf8ff; --sky: #bae6fd; --cyan: #38bdf8; --blue: #0284c7; --deep: #0369a1; --ink: #0f172a; --muted: #44546c; --display: Bahnschrift, "DIN Alternate", "Avenir Next Condensed", system-ui, sans-serif; --ease: cubic-bezier(.16, 1, .3, 1) }
 * { box-sizing: border-box }
-body { margin: 0; font: 1.0625rem/1.65 system-ui, sans-serif; color: var(--muted); background: var(--navy) }
+body { margin: 0; font: 1.0625rem/1.65 system-ui, sans-serif; color: var(--muted); background: #fff }
 header, main { max-width: 72rem; margin: auto; padding: 1rem }
-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center }
-a { color: var(--lime) }
-header a { display: inline-block; padding: .5rem; color: var(--white); text-decoration: none }
-header a:hover, [aria-current] { text-decoration: underline var(--lime) 2px; text-underline-offset: .4em }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; width: calc(100% - 1.5rem); margin-top: .75rem; padding: .4rem 1rem; border-radius: 1.6rem }
+a { color: var(--deep) }
+header a { display: inline-block; padding: .5rem; color: var(--ink); text-decoration: none }
+nav a::after { content: ""; display: block; height: 2px; border-radius: 2px; background: var(--blue); scale: 0 1; transform-origin: 0; transition: scale .4s var(--ease) }
+nav a:hover::after, [aria-current]::after { scale: 1 }
 .brand { font-weight: 800 }
 .skip:not(:focus) { position: absolute; top: -5rem }
-:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px }
-main { padding-block: clamp(2rem, 8vw, 6rem) }
-h1, h2, summary, strong { color: var(--white) }
-h1 { max-width: 12ch; margin: 0 0 1.5rem; font: 700 clamp(3rem, 11vw, 8rem)/.92 var(--display); letter-spacing: -.03em }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px }
+main { overflow-x: clip; padding-block: clamp(1.6rem, 4vw, 3rem) }
+h1, h2, h3, summary, strong, b { color: var(--ink) }
+h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0 0 1rem }
+h1 { margin-bottom: 1.5rem; font-size: clamp(2.9rem, 11vw, 8rem); line-height: .95; text-wrap: balance }
+h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 600 }
+section { margin-top: clamp(2.5rem, 6vw, 5rem) }
+.next { margin: 4rem 0 2rem }
+button, .start { display: inline-block; margin-top: .5rem; padding: .9rem 1.8rem; border: 1px solid #fff; border-radius: 2rem; color: var(--ink); background: linear-gradient(160deg, var(--sky), var(--cyan)); box-shadow: inset 0 1px 1px #fff, 0 1rem 2rem -.8rem #0284c799; font: 700 1em system-ui, sans-serif; text-decoration: none; cursor: pointer; transform: translate(calc(var(--x, 0) * 1rem), calc(var(--y, 0) * .8rem)); transition: transform .3s var(--ease), scale .2s, box-shadow .3s }
+button:active, .start:active { scale: .96 }
+button:hover, .start:hover { box-shadow: inset 0 1px 1px #fff, 0 1.4rem 2.4rem -.6rem #0284c7 }
+[hidden] { display: none !important }
 p { max-width: 62ch }
+dl { margin: 0 }
+dd { margin: 0 0 1rem }
+b { font-variant-numeric: tabular-nums }
+small { font-size: .875rem }
+
+/* Glass. Panels stay mostly white so that text is easy to read. Cards (.card) also lean towards the mouse. */
+header, .glass { border: 1px solid #fff; background: linear-gradient(135deg, #ffffffd9, #ffffff80 60%, #ffffffb3); box-shadow: inset 0 0 1.5rem #ffffffb3, 0 1.8rem 3.5rem -2rem #0284c766; backdrop-filter: blur(14px) saturate(1.5) }
+.glass { padding: clamp(1.3rem, 4vw, 3rem); border-radius: 2rem }
+.card { background: radial-gradient(circle at calc(50% + var(--x, 0) * 100%) calc(50% + var(--y, 0) * 100%), #fff, #ffffff80 70%); transform: perspective(50rem) rotateX(calc(var(--y, 0) * -10deg)) rotateY(calc(var(--x, 0) * 10deg)); transition: transform .4s var(--ease), border-color .3s, box-shadow .4s, scale .2s }
+.card:hover { box-shadow: 0 2.2rem 3.5rem -1.6rem #0284c799 }
+
+/* Background: a slow aurora, lines of light, and floating glass. It is calmer on every page but Home. */
+.sky { position: fixed; inset: 0; z-index: -1; overflow: hidden; background: linear-gradient(160deg, #fff 20%, var(--ice)) }
+.sky::before, .sky b { content: ""; position: absolute; inset: -35%; background: radial-gradient(34% 22% at 32% 36%, #38bdf880, #0000), radial-gradient(30% 26% at 72% 40%, #bae6fd, #0000), radial-gradient(40% 18% at 55% 74%, #7dd3fc80, #0000); opacity: .6; animation: flow 26s ease-in-out infinite alternate }
+.sky b { background: radial-gradient(46% 9% at 50% 45%, #fff, #0000), radial-gradient(40% 8% at 60% 58%, #38bdf859, #0000); animation-duration: 19s; animation-direction: alternate-reverse }
+.sky::after { content: ""; position: absolute; inset: 0 -75rem 0 0; background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 700' fill='none' stroke='%230284c7' stroke-opacity='.18'><path d='M0 350q300-260 600 0t600 0M0 380q300-220 600 0t600 0M0 410q300-180 600 0t600 0M0 440q300-140 600 0t600 0'/><g fill='%23fff' stroke-width='.6'><circle cx='140' cy='120' r='4'/><circle cx='420' cy='560' r='6'/><circle cx='700' cy='90' r='3'/><circle cx='860' cy='610' r='4'/><circle cx='1080' cy='210' r='7'/></g></svg>") 0/75rem; animation: slide 70s linear infinite }
+.sky i { position: absolute; left: 88%; top: 12%; width: 13em; height: 13em; font-size: clamp(.5rem, 1.2vw, 1rem); border: 1px solid #fff; border-radius: 50%; background: radial-gradient(circle at 32% 26%, #fff 5%, #fff0 34%), radial-gradient(circle at 70% 80%, #38bdf866, #fff0 60%), #ffffff4d; box-shadow: inset -.8em -1em 2.4em #0284c72e, inset .5em .7em 1.5em #fff, 0 2.5em 3em -1.5em #0284c766; opacity: .6; animation: float 13s ease-in-out infinite alternate }
+.sky i:nth-of-type(2) { left: -4%; top: 62%; border: 2.4em solid #ffffff8c; background: none; rotate: 1 1 0 50deg; animation-duration: 17s }
+.sky i:nth-of-type(3) { left: 80%; top: 76%; width: 7em; height: 15em; border-radius: 4em; rotate: 38deg; animation-duration: 21s }
+.sky i:nth-of-type(4) { left: 64%; top: 11%; width: 4em; height: 4em; animation-duration: 9s }
+@supports (animation-timeline: scroll()) { .sky i { animation: float 13s ease-in-out infinite alternate, lift linear; animation-timeline: auto, scroll() } }
+
+/* Motion. Weight is drawn as blocks: solid for what is there, clear glass (.off) for what was removed. */
+@property --c { syntax: "<color>"; inherits: true; initial-value: #38bdf8 }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) clamp(12rem, 25vw, 20rem); gap: 0 3rem }
+.hero h1 { animation: title 1s var(--ease) backwards }
+.view { position: sticky; top: 5rem; align-self: start; height: 25rem; perspective: 80rem; pointer-events: none }
+.scene { position: absolute; bottom: 0; left: calc(50% - 4.5rem); width: 9rem; height: 9rem; transform-style: preserve-3d; transform: rotateX(calc(62deg - var(--y, 0) * 16deg)) rotateZ(calc(-45deg + var(--x, 0) * 30deg)); transition: transform .6s var(--ease) }
+.scene::before { content: ""; position: absolute; inset: -5rem; background: radial-gradient(closest-side, #0284c74d, #0000) }
+.scene i { position: absolute; inset: 0; transform-style: preserve-3d; background: linear-gradient(135deg, var(--gloss, #ffffffb3), #fff0 70%) var(--c); box-shadow: inset 0 0 0 1px #0284c733; transform: translateZ(var(--z, 0)) scaleZ(var(--h, 1)) translateZ(1rem); transition: transform .8s var(--ease), --c .6s; animation: drop .9s calc(var(--n, 0) * 70ms + .2s) var(--ease) backwards }
+.scene i::before, .scene i::after { content: ""; position: absolute; background: linear-gradient(var(--shade, #0284c766) 0 0) var(--c) }
+.scene i::before { inset: 100% 0 auto; height: 1rem; transform-origin: top; transform: rotateX(-90deg) }
+.scene i::after { inset: 0 100% 0 auto; width: 1rem; transform-origin: right; transform: rotateY(-90deg); background: linear-gradient(var(--dark, #0284c7b3) 0 0) var(--c) }
+.off { --c: #bae6fd26; --shade: #38bdf81f; --dark: #0284c71f; --gloss: #fff0 }
+@keyframes flow { from { transform: rotate(-14deg) } to { transform: translate(6%, -5%) rotate(16deg) scale(1.25) } }
+@keyframes slide { to { transform: translateX(-75rem) } }
+@keyframes float { to { translate: 1.5em -3em } }
+@keyframes lift { to { transform: translateY(-12em) } }
+@keyframes rise { from { opacity: 0; translate: 0 3rem } }
+@keyframes title { from { opacity: .4; translate: 0 2rem } }
+@keyframes drop { from { translate: 0 0 18rem; scale: 0 } }
+@keyframes grow { from { scale: 0 1 } }
+[data-wait] { opacity: 0 }
+[data-wait], [data-wait] * { animation-play-state: paused !important }
+[data-still] *, [data-still] ::before, [data-still] ::after { animation: none !important; transition: none !important }
+@media print { [data-wait] { opacity: 1 } }
+@media (max-width: 64rem) { .view { scale: .75; transform-origin: bottom } }
+@media (max-width: 47.9rem) { .hero { display: block } .view { position: relative; top: 0; height: 23rem; scale: 1 } }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important } #journey button { display: none } }
+@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto } }
+header { view-transition-name: header }
+#journey { view-transition-name: journey }
+.view { view-transition-name: view }
+[aria-current]::after { view-transition-name: here }
+::view-transition { pointer-events: none }
+::view-transition-group(*) { animation-duration: .45s; animation-timing-function: cubic-bezier(.16, 1, .3, 1) }
+[data-still]::view-transition-group(*), [data-still]::view-transition-old(*), [data-still]::view-transition-new(*) { animation: none !important }

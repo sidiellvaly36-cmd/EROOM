@@ -1,29 +1,87 @@
 <!doctype html>
-<html lang=en>
-<meta charset=utf-8>
-<meta name=viewport content="width=device-width">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<meta name="description" content="How much lighter this site became, as measured in a browser.">
 <title>Impact — EROOM</title>
-<link rel=icon href=data:,>
+<link rel="icon" href="data:,">
 <style>
-body { max-width: 70rem; margin: auto; padding: 1rem; font: 1rem/1.6 system-ui; background: #f7faf7 }
-body, a { color: #123d2b }
-nav a { padding: .5rem; display: inline-block }
-[aria-current] { font-weight: 700 }
-.skip:not(:focus) { position: absolute; top: -5rem }
-h1 { font-size: 3rem; line-height: 1 }
+main h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 600 }
+.figure { margin: 0 0 0 -.05em; font: 300 clamp(6rem, 27vw, 20rem)/.9 var(--display); letter-spacing: -.04em; color: var(--deep); background: linear-gradient(120deg, var(--deep), #0277b3 55%, var(--deep)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: #0000; animation: rise 1.2s .1s var(--ease) backwards }
+main .scene i { inset: auto; left: calc(var(--n) * 3.3rem - 5rem); top: 3rem; width: 2.4rem; height: 2.4rem }
+.lead { font-size: 1.3rem }
+table { width: 100%; margin: 2rem 0 1rem; border-collapse: collapse; font-variant-numeric: tabular-nums }
+th, td { padding: 1.1rem 0; text-align: right; font-weight: 400 }
+th:first-child { text-align: left }
+tbody th { font: 600 clamp(1.1rem, 3vw, 1.6rem)/1.2 var(--display); color: var(--ink) }
+tbody tr { background: linear-gradient(90deg, var(--cyan), var(--blue)) 0 100%/var(--now) 5px no-repeat, linear-gradient(var(--sky), var(--sky)) 0 100%/100% 5px no-repeat }
+tbody tr { animation: shrink 1.6s .3s var(--ease) backwards }
+@keyframes shrink { from { background-size: 100% 5px } }
+td:nth-child(3) { color: var(--ink) }
+td:last-child { color: var(--deep) }
+.notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 1.5rem }
+li { margin: .6rem 0 }
 </style>
-<a class=skip href=#main>Skip to main content</a>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+<a class="brand" href="/">EROOM</a>
 <nav aria-label="Primary navigation">
-<a href=/>Home</a>
-<a href=/explore>Explore</a>
-<a href=/lab>Lab</a>
-<a href=/challenge>Challenge</a>
-<a href=/impact aria-current=page>Impact</a>
-<a href=/resources>Resources</a>
+<a href="/">Home</a>
+<a href="/explore">Explore</a>
+<a href="/lab">Lab</a>
+<a href="/challenge">Challenge</a>
+<a href="/impact" aria-current="page">Impact</a>
+<a href="/resources">Resources</a>
 </nav>
-<main id=main tabindex=-1>
-<p>Page 5 · Impact
+</header>
+<main id="main" tabindex="-1">
+<div class="hero">
+<div>
 <h1>Less transfer. More access.</h1>
-<p>A lighter page can load faster, consume less energy and remain usable across slower networks and older devices.
-<p>Impact is claimed only after a reproducible measurement supports it.
+<p class="figure" data-count="0">{{less}}</p>
+<p class="lead">less to download on Home. The original page weighed <b>{{originalBytes}} B</b> in 5 files. It now weighs <b>{{home}}</b> in {{files}}.</p>
+</div>
+<div class="view" aria-hidden="true"><div class="scene">{{columns}}</div></div>
+</div>
+<section class="glass">
+<h2>Every page, before and after</h2>
+<table>
+<thead><tr><th scope="col">Page</th><th scope="col">Original</th><th scope="col">Now</th><th scope="col">Saved</th></tr></thead>
+<tbody>
+{{report}}
+</tbody>
+</table>
+<small>First visits with an empty cache, measured in Chrome. Each full line is the original Home; the blue part is the page today. <a href="/resources#method">How we measure</a></small>
+</section>
+<section class="notes">
+<div class="glass">
+<h2>What we changed</h2>
+<ul>
+<li>Replaced the React app with plain HTML pages.</li>
+<li>Kept only small scripts, for the parts that react to you.</li>
+<li>Used fonts already on your device.</li>
+<li>Drew every visual in code instead of loading images.</li>
+</ul>
+</div>
+<div class="glass">
+<h2>What we learned</h2>
+<ul>
+<li>The framework weighed far more than the content.</li>
+<li>Shared styles count on every page, so they must stay small.</li>
+<li>Cached files look weightless. Only a first visit shows the real weight.</li>
+</ul>
+</div>
+</section>
+<section class="glass">
+<h2>What this does not prove</h2>
+<p>A lighter page can load faster, consume less energy and remain usable across slower networks and older devices. We measured bytes, not energy or carbon, so we give no figure for those.</p>
+<p>There are {{moves}} ways to go from one of these pages to another. The next page is one third lighter in {{thirds}} of them. The rest pass the challenge rule because the page stays under 14 KB.</p>
+<p>The figures on this page are measurements. The bakery in the Lab is a simulation, and some drawings in Explore are illustrations.</p>
+<p>Impact is claimed only after a reproducible measurement supports it.</p>
+</section>
 </main>
+</body>
+</html>

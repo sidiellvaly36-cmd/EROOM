@@ -12,8 +12,8 @@ Requires Node.js 22.18 or later, and Chrome or Edge. Set `CHROME_PATH` to choose
 `scripts/measure.mjs` serves `dist/` and opens it in a headless browser. It counts the bytes received over the network, including response headers.
 
 1. **Cold loads.** Each page is opened directly in a new browser context, so nothing is cached. The median of 5 runs is compared with the limit in `CHALLENGE_COMPLIANCE.md`.
-2. **One session.** A visitor follows the links from Home to Impact with a normal cache. Only newly transferred bytes count for each page.
-3. **Checks.** Routes are tested directly, with a trailing slash, after a refresh and with unknown addresses. All 16 navigation links are followed. Text must have a contrast of at least 4.5:1, and no page may overflow at 320 or 1280 px.
+2. **One session.** A visitor follows the links from Home to Resources with a normal cache. Only newly transferred bytes count for each page.
+3. **Checks.** Routes are tested directly, with a trailing slash, after a refresh and with unknown addresses. All 36 navigation links are followed. Text must have a contrast of at least 4.5:1, and no page may overflow at 320 or 1280 px.
 
 The command exits with code 1 if any check or transition fails.
 
@@ -30,7 +30,7 @@ Every page shows a bar with the visitor's journey so far. It keeps these figures
 
 The 404 page adds to the session total, but it is not a stage and is never used in a comparison.
 
-`npm run weigh` must run between two builds, because the recorded weights are written into the pages. `npm run check` does this. `npm run journey` tests the indicator against the bytes the browser received.
+`npm run weigh` must run between two builds, because the recorded weights are written into the pages. `npm run check` does this. `npm run journey` tests the indicator against the bytes the browser received. `npm run interact` uses the Lab, the Challenge and the achievements at three screen widths, and presses Tab through every page. It also checks that motion can be paused and never leaves content hidden.
 
 Known limits:
 
@@ -43,6 +43,9 @@ Known limits:
 
 Results depend on the server's compression and headers. The small pages are sensitive to both, so measure the deployed site separately before quoting figures for it.
 
-## Home dashboard
+## Figures shown on the pages
 
-The dashboard shows Home's own transfer, using the browser's timing APIs. On a return visit it shows CACHED VISIT, because cached files make the total too low to use as a baseline.
+- Home lists what the current visit downloaded, as reported by the browser. Files reused from the cache count as 0 KB.
+- Impact's current weights, reductions and transition count are written at build time from `measurements/weights.json`. The original weights are in `src/stages.ts`, from Git commit `e11048a`. `npm run journey` checks Impact's figures against `measurements/latest.json`.
+- The Lab's bakery is a simulation with example sizes. Its "We made these choices too" section uses measured figures.
+- Explore's breakdown of the original Home is a fixed historical measurement.

@@ -4,7 +4,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { readPage, root, start, total, withColdPage } from './browser.mjs'
-import { stages } from '../src/stages.ts'
+import { ORIGINAL_BYTES, stages } from '../src/stages.ts'
 import { weightLimit } from '../src/utils/performance.ts'
 
 // Browsers report a fixed 300 bytes of headers per response, so small differences are expected.
@@ -116,11 +116,31 @@ try {
       const links = await evaluate(`document.querySelectorAll('nav a').length`)
       const bar = await evaluate(readBar)
       const weight = measured[path] && `${(measured[path] / 1000).toFixed(1)} KB`
-      const ok = page.heading === heading && links >= stages.length && bar.session === 'needs JavaScript' && bar.visible && (!weight || bar.page === weight)
+      const ok = page.heading === heading && links >= stages.length && bar.session === 'needs JavaScript' && bar.visible && (!weight || Math.abs(parseFloat(bar.page) - measured[path] / 1000) < 0.06)
       plain.push({ page: label, heading: page.heading, links, 'weight shown': bar.page, 'weight measured': weight, result: expect(ok, `${label} without JavaScript: heading ${page.heading}, ${links} links, ${JSON.stringify(bar)}`) })
     })
   }
   console.table(plain)
+
+  console.log('Figures shown on Impact, against the measurements:')
+  await withColdPage(client, `${base}/impact`, async ({ evaluate }) => {
+    const shown = await evaluate(`[...document.querySelectorAll('tbody tr')].map((row) => [...row.cells].map((cell) => cell.textContent))`)
+    const headline = await evaluate(`document.querySelector('.figure').textContent`)
+    const near = (text, value) => Math.abs(parseFloat(text) - value) < 0.11
+    const reduction = (path) => 100 - (measured[path] / ORIGINAL_BYTES[path]) * 100
+    const figures = stages.map(([label, path], i) => {
+      const [name, before, now, less] = shown[i] ?? []
+      const original = ORIGINAL_BYTES[path]
+      const ok = name === label && near(now, measured[path] / 1000)
+        && (original ? near(before, original / 1000) && near(less, reduction(path)) : before === 'New page' && less === '–')
+      return { page: label, before, now, less, measured: measured[path], result: expect(ok, `Impact shows ${JSON.stringify(shown[i])} for ${label}`) }
+    })
+    expect(near(headline, reduction('/')), `Impact headline shows ${headline}`)
+    const weights = stages.map(([, path]) => measured[path])
+    const thirds = weights.flatMap((from) => weights.filter((to) => to <= (from * 2) / 3)).length
+    expect(await evaluate(`document.querySelector('main').textContent.includes('one third lighter in ${thirds} of them')`), `Impact does not say that ${thirds} transitions are one third lighter`)
+    console.table(figures)
+  })
   console.log(`Largest gap between counted and received bytes: ${largestGap} B`)
   console.log(`Problems: ${problems.length ? `\n${problems.join('\n')}` : 'none'}`)
   if (problems.length) process.exitCode = 1

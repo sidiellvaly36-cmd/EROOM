@@ -1,27 +1,33 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width">
+<meta name="description" content="References for building lighter web pages, and how this site is measured.">
 <title>Resources — EROOM</title>
 <link rel="icon" href="data:,">
 <style>
-body { margin: 0; font: 1rem/1.6 Inter, system-ui, sans-serif; color: #17251d; background: #f7faf7 }
-header, main { padding: 1rem max(1rem, 50vw - 560px) }
-header { background: #fff; border-bottom: 1px solid #dfe8e1 }
-header a { display: inline-block; padding: .5rem; color: #123d2b; text-decoration: none }
-[aria-current], b { font-weight: 800 }
-.skip { position: absolute; top: -5rem }
-.skip:focus { top: 0; background: #fff }
-h1, h2, a { color: #123d2b; line-height: 1 }
-h1 { font-size: clamp(2.8rem, 6vw, 5.5rem); letter-spacing: -.06em }
-h2 { font-size: 1.15rem; margin: 1.5rem 0 0 }
-p { margin: .5rem 0 }
+main h1 { font-size: clamp(2.9rem, 8vw, 5.5rem) }
+.shelf { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem 4rem; margin: 1.5rem 0 0; padding: 2rem clamp(1.3rem, 4vw, 3rem) }
+.shelf h2 { margin: 0; font-size: 1.6rem }
+.shelf p { margin: .5rem 0 0 }
+ul { margin: 0; padding: 0; list-style: none }
+li { margin-bottom: 1.2rem }
+li a { display: block; font: 400 clamp(1.4rem, 3vw, 1.9rem)/1.2 var(--display); color: var(--ink); text-decoration: underline var(--blue) 1px; text-underline-offset: .25em }
+li a { transition: translate .4s var(--ease), color .3s }
+li a:hover { color: var(--deep); translate: .6rem }
+.scene i { --c: #fff; --h: .15; --z: calc(var(--n) * 1.5rem) }
+.scene i:first-child { --c: #38bdf8 }
+#method { margin-top: 3rem; color: var(--ink); background: linear-gradient(135deg, var(--sky), var(--ice) 60%, #fff) }
+#method dt { font-weight: 700 }
+#method dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 0 3rem }
 </style>
+</head>
 <body>
-<header>
 <a class="skip" href="#main">Skip to main content</a>
+<header>
+<a class="brand" href="/">EROOM</a>
 <nav aria-label="Primary navigation">
-<a href="/"><b>EROOM</b></a>
 <a href="/">Home</a>
 <a href="/explore">Explore</a>
 <a href="/lab">Lab</a>
@@ -31,23 +37,63 @@ p { margin: .5rem 0 }
 </nav>
 </header>
 <main id="main" tabindex="-1">
-<p>Page 6 · Resources</p>
+<div class="hero">
+<div>
 <h1>Text first. Always useful.</h1>
-<h2>Browser APIs</h2>
-<p>Observe navigation and resource timing without external libraries.</p>
-<h2>Semantic HTML</h2>
-<p>Use native structure instead of a rendering-heavy component framework.</p>
-<h2>CSS only</h2>
-<p>Use layout and visualization primitives without animation dependencies.</p>
-<h2>Cold cache</h2>
-<p>Compare cold loads and report cached or hidden transfer information.</p>
-<h2>References</h2>
+<p>The references behind this site, sorted by what they help you do. To see how we got our own figures, read <a href="#method">How we measure</a>.</p>
+</div>
+<div class="view" aria-hidden="true"><div class="scene"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i></div></div>
+</div>
+<section class="shelf glass">
+<div><h2>Guidelines</h2><p>Start with what experts already agree on.</p></div>
 <ul>
-<li><a href="https://www.w3.org/TR/web-sustainability-guidelines/">Web Sustainability Guidelines</a> (W3C)
-<li><a href="https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/" hreflang="fr" lang="fr">Référentiel général d'écoconception</a> (French government)
-<li><a href="https://www.w3.org/WAI/WCAG22/quickref/">WCAG 2.2 quick reference</a> (W3C)
-<li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/HTML">HTML and accessibility</a> (MDN)
+<li><a href="https://www.w3.org/TR/web-sustainability-guidelines/">Web Sustainability Guidelines</a> W3C</li>
+<li><a href="https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/" hreflang="fr" lang="fr">Référentiel général d'écoconception</a> French government, in French</li>
+<li><a href="https://www.w3.org/WAI/WCAG22/quickref/">WCAG 2.2 quick reference</a> W3C</li>
 </ul>
+</section>
+<section class="shelf glass">
+<div><h2>Semantic HTML</h2><p>Use native structure instead of a rendering-heavy component framework.</p></div>
+<ul>
+<li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/HTML">HTML and accessibility</a> MDN</li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements">HTML elements</a> MDN</li>
+</ul>
+</section>
+<section class="shelf glass">
+<div><h2>CSS only</h2><p>Use layout and visualization primitives without animation dependencies.</p></div>
+<ul>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout">CSS grid layout</a> MDN</li>
+</ul>
+</section>
+<section class="shelf glass">
+<div><h2>Browser APIs</h2><p>Observe navigation and resource timing without external libraries.</p></div>
+<ul>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/API/PerformanceResourceTiming">Resource timing</a> MDN</li>
+</ul>
+</section>
+<section class="shelf glass">
+<div><h2>Cold cache</h2><p>Compare cold loads and report cached or hidden transfer information.</p></div>
+<ul>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching">HTTP caching</a> MDN</li>
+<li><a href="https://developer.chrome.com/docs/devtools/network">Network panel</a> Chrome DevTools</li>
+</ul>
+</section>
+<section class="shelf glass">
+<div><h2>EROOM</h2><p>Read where the idea behind our name comes from.</p></div>
+<ul>
+<li><a href="https://boavizta.org/en/eroom/the-genesis">The genesis of EROOM</a> Boavizta</li>
+</ul>
+</section>
+<section id="method" class="glass">
+<h2>How we measure</h2>
+<dl>
+<div><dt>Page weight</dt><dd>Chrome opens each page with an empty cache. We add up every byte it receives.</dd></div>
+<div><dt>What counts</dt><dd>HTML, styles, scripts and response headers, including the journey indicator. Text is counted compressed, as it travels.</dd></div>
+<div><dt>Cached files</dt><dd>They add nothing to “Downloaded now”. “Page weight” always shows the full first visit.</dd></div>
+<div><dt>Challenge rule</dt><dd>Each page must be one third lighter than the previous one, or weigh no more than 14 KB (14,000 B). The indicator says which condition was met.</dd></div>
+<div><dt>Limits</dt><dd>We measured in Chrome on a local server, so another browser or host can give slightly different figures. The session total is your browser's own estimate.</dd></div>
+</dl>
+</section>
 </main>
 </body>
 </html>

@@ -22,21 +22,21 @@ Open the URL printed by Vite.
 npm run check
 ```
 
-This runs the linter, the tests, the type check and production build, then the browser checks: page weights, routes, links, text contrast and layout. It needs Chrome or Edge. To view the production build, run `npm run preview`.
+This runs the linter, the tests, the type check and production build, then the browser checks: page weights, routes, links, text contrast, layout, the journey indicator and the interactive features. It takes about ten minutes. It needs Chrome or Edge. To view the production build, run `npm run preview`.
 
 ## Measurements
 
-Challenge rule: `weight(N) <= max(14 KB, 2/3 × weight(N-1))`. The team's chosen minimum threshold is 14 KB, read as 14,000 bytes. Home weighs 6,711 B. The original React Home was measured at 77,139 B.
+Challenge rule: `weight(N) <= max(14 KB, 2/3 × weight(N-1))`. The team's chosen minimum threshold is 14 KB, read as 14,000 bytes. Home weighs 8,757 B. The original React Home was measured at 77,139 B.
 
 | Transition | Weight | Reduction | One third lighter | Under 14 KB | Result |
 |---|---:|---:|---|---|---|
-| Home → Explore | 4,951 B | 26.23% | No | Yes | PASS |
-| Explore → Lab | 4,588 B | 7.33% | No | Yes | PASS |
-| Lab → Challenge | 4,636 B | -1.05% | No | Yes | PASS |
-| Challenge → Impact | 3,424 B | 26.14% | No | Yes | PASS |
-| Impact → Resources | 3,988 B | -16.47% | No | Yes | PASS |
+| Home → Explore | 7,720 B | 11.84% | No | Yes | PASS |
+| Explore → Lab | 9,185 B | -18.98% | No | Yes | PASS |
+| Lab → Challenge | 8,666 B | 5.65% | No | Yes | PASS |
+| Challenge → Impact | 7,399 B | 14.62% | No | Yes | PASS |
+| Impact → Resources | 7,518 B | -1.61% | No | Yes | PASS |
 
-The rule accepts either condition. Of the 30 possible transitions between the six pages, 2 are at least one third lighter (Home → Impact and Home → Resources). The other 28 pass only because the page is under 14 KB.
+The rule accepts either condition. Of the 30 possible transitions between the six pages, none is one third lighter. All 30 pass only because the page is under 14 KB.
 
 ### Method
 
@@ -50,9 +50,9 @@ A bar on every page shows the visitor the current page's weight and the session 
 
 - `/`: Mission Control
 - `/explore`: where page weight comes from
-- `/lab`: what to cut first
-- `/challenge`: short questions
-- `/impact`: results
-- `/resources`: guidelines and references
+- `/lab`: a simulator where visitors make a heavy page lighter
+- `/challenge`: a quiz that shows one question at a time, explains each answer and ends with a score
+- `/impact`: measured results
+- `/resources`: references, and how the site is measured
 
 The site has no backend, tracking, external services or runtime dependencies.

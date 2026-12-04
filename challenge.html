@@ -3,10 +3,68 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
-<meta name="description" content="Five short questions about lighter web pages.">
+<meta name="description" content="Six short questions about lighter web pages.">
 <title>Challenge — EROOM</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="/src/mission.css">
+<style>
+main .hero { grid-template-columns: 1fr minmax(0, 42rem) 1fr; gap: 0 }
+.play { grid-column: 2; text-align: center }
+main#main { padding-top: 1.2rem }
+main h1 { margin-bottom: .4rem; font-size: clamp(2rem, 5vw, 3.4rem) }
+.play > p { margin: 0 0 .8rem; max-width: none; font-size: .95rem; text-wrap: balance }
+.score { display: flex; align-items: center; gap: 1rem; margin-bottom: .6rem; scroll-margin-top: .6rem; visibility: hidden }
+.on .score { visibility: visible }
+progress { flex: 1; height: .7rem; border: 0; border-radius: 1rem; overflow: hidden; appearance: none; background: #fff }
+::-webkit-progress-bar { background: #fff }
+::-webkit-progress-value { border-radius: 1rem; background: linear-gradient(90deg, var(--cyan), var(--blue)); transition: inline-size .7s var(--ease) }
+::-moz-progress-bar { border-radius: 1rem; background: var(--blue) }
+output { font-weight: 700; color: var(--ink) }
+
+/* Blurring a moving background again in every frame is slow, so the cards are clear glass, a little whiter. */
+.quiz article { background: linear-gradient(135deg, #ffffffeb, #ffffffa6 60%, #ffffffcc); backdrop-filter: none }
+
+/* One card at a time, always in the same place. Without JavaScript, the cards scroll sideways. */
+.quiz { display: grid; grid-auto-columns: 100%; overflow-x: auto; scroll-snap-type: x mandatory; counter-reset: q; text-align: left }
+.quiz article { grid-row: 1; padding: clamp(1.2rem, 3vw, 2rem); scroll-snap-align: start }
+.on .quiz { overflow: visible }
+.on article { grid-area: 1/1; visibility: hidden; padding-bottom: 4.6rem }
+.on .now { visibility: visible; animation: enter .7s .2s var(--ease) backwards }
+.on .out { animation: leave .4s ease-in }
+@keyframes enter { from { opacity: 0; transform: perspective(60rem) translateX(70%) rotateY(-30deg) } }
+@keyframes leave { from { visibility: visible } to { visibility: hidden; opacity: 0; transform: perspective(60rem) translateX(-70%) rotateY(30deg) } }
+main h2 { font-size: clamp(1.35rem, 3.4vw, 1.65rem) }
+h2:focus { outline: 0 }
+article:not(#result) h2::before { counter-increment: q; content: "QUESTION " counter(q) " / 6"; display: block; margin-bottom: .4rem; font: 700 .85rem system-ui, sans-serif; letter-spacing: .12em; color: var(--deep) }
+article button { display: block; width: 100%; margin: .5rem 0; padding: .65rem 1.1rem; border: 1px solid var(--sky); border-radius: 1rem; color: var(--ink); background: #ffffffb3; box-shadow: none; font: inherit; text-align: left; transform: none; transition: border-color .3s, translate .3s var(--ease), box-shadow .3s }
+article button:enabled:not([aria-disabled]):hover { border-color: var(--blue); translate: .4rem; box-shadow: 0 1rem 1.6rem -1.2rem var(--blue) }
+article [aria-disabled] { color: var(--muted); cursor: default }
+[data-picked] { border-color: var(--muted); animation: shake .4s }
+article [data-right][aria-disabled] { border-color: var(--blue); color: var(--deep) }
+article [data-right][data-picked] { position: relative; background: linear-gradient(90deg, var(--ice), var(--sky)) no-repeat; animation: sweep .6s var(--ease) }
+[data-picked]::after { content: "✗"; float: right }
+article [data-right][aria-disabled]::after { content: "✓"; float: right; font-weight: 700 }
+[data-right][data-picked]::before, .won::after { content: ""; position: absolute; left: 50%; top: 50%; width: 7px; height: 7px; border-radius: 50%; opacity: 0; color: var(--cyan); box-shadow: 0 -5rem, 6rem -3rem, 9rem 0, 6rem 3rem, 0 5rem, -6rem 3rem, -9rem 0, -6rem -3rem; animation: burst 1.1s var(--ease) }
+@keyframes shake { 25%, 75% { translate: -6px } 50% { translate: 6px } }
+@keyframes sweep { from { background-size: 0 } }
+@keyframes burst { from { opacity: 1; scale: 0 } }
+summary { padding: .4rem 0; cursor: pointer; font-weight: 700 }
+details p { margin: 0 }
+[open] p { animation: rise .6s var(--ease) }
+/* Keeps room for the explanation, so the card does not change size. */
+.on details:not([open])::details-content { content-visibility: visible; visibility: hidden }
+#next { grid-area: 1/1; place-self: end; z-index: 1; margin: 0 clamp(1.2rem, 3vw, 2rem) 1.2rem; padding: .7rem 1.8rem; animation: rise .5s .2s var(--ease) backwards }
+#result b { position: relative; float: right; font: 300 clamp(4rem, 14vw, 6rem)/.8 var(--display); color: var(--deep) }
+#result ol { clear: both; margin: 1rem 0; padding: 0; list-style: none }
+#result li { padding: .45rem 0; border-top: 1px solid var(--sky); color: var(--ink); line-height: 1.4 }
+#result small { display: block; color: var(--muted) }
+#result .good small { color: var(--deep) }
+#result p { margin: .5rem 0 }
+.scene i { --z: calc(var(--n) * 1.9rem); --h: 1.5 }
+.scene .right { --c: #38bdf8; --shade: #0284c766; --dark: #0284c7b3; animation: drop .9s var(--ease) }
+.scene .wrong { --c: #fff; --shade: #94a3b880; --dark: #94a3b8; animation: drop .9s var(--ease) }
+@media (max-width: 72rem) { .live { display: none } }
+.live { translate: 1rem }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -22,28 +80,67 @@
 </nav>
 </header>
 <main id="main" tabindex="-1">
+<div class="hero">
+<div class="play">
 <h1>Which one is lighter?</h1>
-<p>Pick your answer, then open the question to check it.</p>
-<details>
-<summary>A large photo: PNG or AVIF?</summary>
-<p>AVIF. PNG keeps every pixel exactly, which makes photos very large. It suits screenshots and flat graphics better.</p>
-</details>
-<details>
-<summary>A menu that opens and closes: a JavaScript library or the HTML details element?</summary>
-<p>The details element. It works with a keyboard and needs no download.</p>
-</details>
-<details>
-<summary>Body text: a custom web font or a system font?</summary>
-<p>A system font. It is already on the device, so it costs nothing to load.</p>
-</details>
-<details>
-<summary>A button: a styled div or the HTML button element?</summary>
-<p>The button element. It is also the more accessible choice: keyboards and screen readers support it without extra code.</p>
-</details>
-<details>
-<summary>A page that is slow on the first visit: longer caching or fewer files?</summary>
-<p>Fewer files. Caching only helps visitors who come back.</p>
-</details>
+<p>Six questions, one answer each. You can also open an answer without guessing, but it scores no point.</p>
+<div class="score"><progress max="6" value="1" aria-label="Question"></progress><output></output></div>
+<div class="quiz">
+<article class="glass now">
+<h2 tabindex="-1">Which format makes a large photo lightest?</h2>
+<button type="button" disabled>PNG</button>
+<button type="button" disabled data-right>AVIF</button>
+<button type="button" disabled>JPEG</button>
+<details><summary>Show the answer</summary><p><b>AVIF.</b> AVIF usually wins for photos. PNG keeps every pixel exactly, which makes photos very large. It suits screenshots and flat graphics better.</p></details>
+</article>
+<article class="glass">
+<h2 tabindex="-1">What is the lightest way to build a menu that opens and closes?</h2>
+<button type="button" disabled data-right>The HTML details element</button>
+<button type="button" disabled>A JavaScript library</button>
+<button type="button" disabled>A short custom script</button>
+<details><summary>Show the answer</summary><p><b>The HTML details element.</b> The details element works with a keyboard and needs no download.</p></details>
+</article>
+<article class="glass">
+<h2 tabindex="-1">Which font costs nothing to load?</h2>
+<button type="button" disabled>A custom web font</button>
+<button type="button" disabled>A single variable font</button>
+<button type="button" disabled data-right>A system font</button>
+<details><summary>Show the answer</summary><p><b>A system font.</b> A system font is already on the device.</p></details>
+</article>
+<article class="glass">
+<h2 tabindex="-1">Which button works for the most people?</h2>
+<button type="button" disabled>A styled div</button>
+<button type="button" disabled data-right>The HTML button element</button>
+<button type="button" disabled>An image with a click script</button>
+<details><summary>Show the answer</summary><p><b>The HTML button element.</b> Keyboards and screen readers support the button element without extra code.</p></details>
+</article>
+<article class="glass">
+<h2 tabindex="-1">A page is slow on the first visit. What helps?</h2>
+<button type="button" disabled>Longer caching</button>
+<button type="button" disabled>A loading animation</button>
+<button type="button" disabled data-right>Fewer, smaller files</button>
+<details><summary>Show the answer</summary><p><b>Fewer, smaller files.</b> Caching only helps visitors who come back, and an animation is one more thing to load.</p></details>
+</article>
+<article class="glass">
+<h2 tabindex="-1">A bakery wants a lighter page. What should go first?</h2>
+<button type="button" disabled data-right>A chat widget nobody opens</button>
+<button type="button" disabled>The photo of the bread</button>
+<button type="button" disabled>The opening hours</button>
+<details><summary>Show the answer</summary><p><b>A chat widget nobody opens.</b> Cut what visitors do not use. The photo can be made smaller, and text weighs almost nothing.</p></details>
+</article>
+<article id="result" class="glass" hidden>
+<b></b>
+<h2 tabindex="-1">Final score</h2>
+<p></p>
+<ol></ol>
+<p>Achievement unlocked: Eco Thinker. <a href="/">See all your achievements</a></p>
+</article>
+<button id="next" type="button" aria-describedby="why" hidden></button>
+</div>
+</div>
+<div class="view live" aria-hidden="true"><div class="scene"><i class="off" style="--n:0"></i><i class="off" style="--n:1"></i><i class="off" style="--n:2"></i><i class="off" style="--n:3"></i><i class="off" style="--n:4"></i><i class="off" style="--n:5"></i></div></div>
+</div>
 </main>
+<script type="module" src="/src/challenge.ts"></script>
 </body>
 </html>

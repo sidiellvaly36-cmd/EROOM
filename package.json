@@ -12,7 +12,8 @@
     "measure": "node scripts/measure.mjs",
     "weigh": "node scripts/weigh.mjs",
     "journey": "node scripts/journey.mjs",
-    "check": "npm run lint && npm test && npm run build && npm run weigh && npm run build && npm run measure && npm run journey"
+    "interact": "node scripts/interact.mjs",
+    "check": "npm run lint && npm test && npm run build && npm run weigh && npm run build && npm run measure && npm run journey && npm run interact"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",

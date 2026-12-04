@@ -1,9 +1,44 @@
 {
-  "/": 6712,
-  "/explore": 4952,
-  "/lab": 4588,
-  "/challenge": 4636,
-  "/impact": 3425,
-  "/resources": 3988,
-  "/404": 4209
+  "/": {
+    "bytes": 9786,
+    "files": 4,
+    "scripts": 3353,
+    "styles": 3465
+  },
+  "/explore": {
+    "bytes": 8592,
+    "files": 3,
+    "scripts": 2070,
+    "styles": 3465
+  },
+  "/lab": {
+    "bytes": 10082,
+    "files": 4,
+    "scripts": 3168,
+    "styles": 3465
+  },
+  "/challenge": {
+    "bytes": 10834,
+    "files": 4,
+    "scripts": 3702,
+    "styles": 3465
+  },
+  "/impact": {
+    "bytes": 8297,
+    "files": 3,
+    "scripts": 2070,
+    "styles": 3465
+  },
+  "/resources": {
+    "bytes": 8351,
+    "files": 3,
+    "scripts": 2070,
+    "styles": 3465
+  },
+  "/404": {
+    "bytes": 6547,
+    "files": 3,
+    "scripts": 2070,
+    "styles": 3465
+  }
 }

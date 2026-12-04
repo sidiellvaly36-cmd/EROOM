@@ -1,5 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { calculateReduction, measurePageResources, weightLimit } from './performance'
+import { measurePageResources } from './page-resources'
+import { calculateReduction, weightLimit } from './performance'
 import type { PageMeasurement } from '../types/performance'
 
 function measurement(bytes: number, reliable = true): PageMeasurement {

@@ -114,10 +114,43 @@ export async function withColdPage({ send, listeners }, url, callback) {
     return await callback({ evaluate, load, act, open, click, first, command: (method, params) => send(method, params, sessionId) })
   } finally {
     listeners.delete(listener)
-    await send('Target.disposeBrowserContext', { browserContextId })
+    // Chrome sometimes never confirms this, and nothing depends on it.
+    send('Target.disposeBrowserContext', { browserContextId }).catch(() => {})
   }
 }
 
+// Runs in the page. Contrast (WCAG) of all visible text against the colours rendered behind it.
+function contrast() {
+  const parse = (color) => { const [r, g, b, a = 1] = color.match(/[\d.]+/g).map(Number); return [r, g, b, a] }
+  const blend = (top, under) => [0, 1, 2].map((i) => top[i] * top[3] + under[i] * (1 - top[3]))
+  const luminance = (rgb) => rgb
+    .map((value) => value / 255)
+    .map((value) => (value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4))
+    .reduce((sum, value, i) => sum + value * [0.2126, 0.7152, 0.0722][i], 0)
+  const backgroundOf = (element) => {
+    const color = parse(getComputedStyle(element).backgroundColor)
+    if (color[3] === 1) return color.slice(0, 3)
+    return blend(color, element.parentElement ? backgroundOf(element.parentElement) : [255, 255, 255])
+  }
+  return [...document.querySelectorAll('body, body *')]
+    .filter((element) => !element.closest('script, style, [aria-hidden=true]'))
+    .filter((element) => [...element.childNodes].some((node) => node.nodeType === 3 && node.data.trim()))
+    .map((element) => {
+      const background = backgroundOf(element)
+      const color = blend(parse(getComputedStyle(element).color), background)
+      const [light, dark] = [luminance(color), luminance(background)].sort((a, b) => b - a)
+      return {
+        text: element.textContent.trim().slice(0, 40),
+        heading: element.matches('.eyebrow, h1, h1 *, h2, h3'),
+        color: `rgb(${color.map(Math.round)})`,
+        background: `rgb(${background.map(Math.round)})`,
+        ratio: (light + 0.05) / (dark + 0.05),
+      }
+    })
+}
+export const readContrast = `(${contrast})()`
+// Screenshots of a whole page need the parts that appear on scroll.
+export const showAll = `document.querySelectorAll('[data-wait]').forEach((part) => part.removeAttribute('data-wait'))`
 export const readPage = `({ path: location.pathname, heading: document.querySelector('h1')?.textContent })`
 export const total = (requests) => requests.reduce((sum, request) => sum + request.bytes, 0)
 

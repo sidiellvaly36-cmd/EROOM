@@ -3,10 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
-<meta name="description" content="Five decisions that make a web page lighter.">
+<meta name="description" content="Make a heavy page lighter and see what each choice changes.">
 <title>Lab — EROOM</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="/src/mission.css">
+<style>
+html { scroll-padding-top: 11rem }
+main .total { position: sticky; top: .5rem; z-index: 1; margin: 2.5rem 0 1rem; padding: 1rem 1.4rem 1.4rem; background: #ffffffe0 }
+.total b { font: 300 clamp(3rem, 9vw, 6rem)/1 var(--display); color: var(--deep) }
+output { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1.5rem }
+.bar { position: relative; display: flex; gap: 2px; height: 1.2rem; margin-top: .6rem; border-radius: 1rem; background: var(--ice); box-shadow: inset 0 0 0 1px var(--sky) }
+.bar i { border-radius: .3rem; background: linear-gradient(90deg, var(--cyan), var(--blue)) }
+.bar i:first-child { border-radius: 1rem .3rem .3rem 1rem }
+.bar::after { content: ""; position: absolute; left: 33.3%; top: -.3rem; bottom: -.3rem; border-left: 3px solid var(--ink) }
+fieldset { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: .75rem; margin: 2.5rem 0; padding: 0; border: 0 }
+legend { margin-bottom: 1rem; padding: 0; font: 600 1.6rem/1.2 var(--display); color: var(--ink) }
+label { padding: 1rem; border: 1px solid #fff; border-radius: 1.2rem; box-shadow: 0 1rem 2rem -1.2rem #0284c780; cursor: pointer }
+label:active { scale: .97 }
+label:hover { border-color: var(--cyan) }
+label:has(:checked) { border-color: var(--blue); box-shadow: 0 0 0 1px var(--blue), 0 1.2rem 2rem -1.2rem var(--blue) }
+input { margin: 0 .3rem 0 0; accent-color: var(--blue) }
+label span, label small { display: block }
+input:not(:checked) ~ small { visibility: hidden }
+.real { display: flex; flex-wrap: wrap; gap: 1rem 4rem }
+.real b { display: block; font: 300 2.2rem/1.2 var(--display) }
+@media (max-width: 40rem) { input:not(:checked) ~ small { display: none } }
+.bar i { transition: width .6s var(--ease) }
+:checked ~ small { animation: rise .5s var(--ease) }
+.said { position: absolute; clip-path: inset(50%) }
+.scene i:nth-child(even):not(.off) { --c: #7dd3fc }
+.scene .goal { inset: -1.2rem; border: 2px solid var(--deep); box-shadow: none; background: none; transform: translateZ(5rem) }
+.goal::before, .goal::after { display: none }
+.total b { position: relative }
+.won::after { content: ""; position: absolute; left: 50%; top: 50%; width: 7px; height: 7px; border-radius: 50%; opacity: 0; box-shadow: 0 -6rem, 5rem -4rem, 8rem 0, 5rem 4rem, 0 6rem, -5rem 4rem, -8rem 0, -5rem -4rem; animation: burst 1.1s var(--ease) }
+@keyframes burst { from { opacity: 1; scale: 0 } }
+@media (max-width: 47.9rem) { .live { display: none } }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -22,20 +53,62 @@
 </nav>
 </header>
 <main id="main" tabindex="-1">
+<div class="hero">
+<div>
 <h1>Choose what to cut.</h1>
-<p>Most heavy pages can lose weight without losing anything a visitor would miss. These five decisions usually matter most.</p>
-<dl>
-<dt><strong>Optimize large images</strong></dt>
-<dd>Resize them to the space they fill, then save them as AVIF or WebP.</dd>
-<dt><strong>Remove unnecessary JavaScript</strong></dt>
-<dd>If HTML or CSS can do the job, the script has no reason to be downloaded.</dd>
-<dt><strong>Delete unused CSS</strong></dt>
-<dd>Styles for other pages and old components still travel with every visit.</dd>
-<dt><strong>Draw effects instead of downloading them</strong></dt>
-<dd>A gradient or a simple shape takes a few lines of CSS or SVG.</dd>
-<dt><strong>Question every external resource</strong></dt>
-<dd>Fonts, widgets and trackers often load further files of their own.</dd>
+<p>A bakery's page weighs 2,500 KB. Get it under 1 MB (1,000 KB) without taking anything useful away from its visitors.</p>
+<p><strong>This is a simulation.</strong> The bakery and its sizes are examples we chose, not measurements.</p>
+<form autocomplete="off">
+<div class="total glass">
+<output><b aria-hidden="true">2,500 KB</b> <span class="said">2,500 KB.</span> <span>Your goal is the line at 1 MB.</span></output>
+<div class="bar" aria-hidden="true"><i style="width:40%"></i><i style="width:23.3%"></i><i style="width:10.7%"></i><i style="width:3%"></i><i style="width:6.33%"></i></div>
+</div>
+<noscript><p>The total needs JavaScript. Each choice still shows its own size and effect.</p></noscript>
+<fieldset>
+<legend>The photo of the bread</legend>
+<label class="card"><input type="radio" name="photo" value="1200" checked> <b>Keep the original</b> <span>1,200 KB</span> <small>It is 4000 pixels wide, on a page that shows it at 800.</small></label>
+<label class="card"><input type="radio" name="photo" value="90"> <b>Resize it and save it as AVIF</b> <span>90 KB</span> <small>It looks the same on the page.</small></label>
+<label class="card"><input type="radio" name="photo" value="0" data-lost="the photo"> <b>Delete it</b> <span>0 KB</span> <small>Visitors no longer see what the bakery sells.</small></label>
+</fieldset>
+<fieldset>
+<legend>The moving background</legend>
+<label class="card"><input type="radio" name="background" value="700" checked> <b>Keep the video</b> <span>700 KB</span> <small>It plays for everyone, even on mobile data.</small></label>
+<label class="card"><input type="radio" name="background" value="1100"> <b>Turn it into a GIF</b> <span>1,100 KB</span> <small>GIF compresses movement badly, so the page gets heavier.</small></label>
+<label class="card"><input type="radio" name="background" value="1"> <b>Draw it with CSS</b> <span>1 KB</span> <small>A gradient sets the mood in a few lines.</small></label>
+</fieldset>
+<fieldset>
+<legend>The menu script</legend>
+<label class="card"><input type="radio" name="script" value="320" checked> <b>Keep the whole library</b> <span>320 KB</span> <small>The menu uses a small part of it.</small></label>
+<label class="card"><input type="radio" name="script" value="40"> <b>Keep only the code it uses</b> <span>40 KB</span> <small>The menu works exactly as before.</small></label>
+<label class="card"><input type="radio" name="script" value="0"> <b>Use the HTML details element</b> <span>0 KB</span> <small>It opens and closes with no script, and works with a keyboard.</small></label>
+</fieldset>
+<fieldset>
+<legend>The stylesheet</legend>
+<label class="card"><input type="radio" name="css" value="90" checked> <b>Keep the whole theme</b> <span>90 KB</span> <small>Styles for other pages and old components still travel with every visit.</small></label>
+<label class="card"><input type="radio" name="css" value="12"> <b>Keep only the styles in use</b> <span>12 KB</span> <small>Nothing changes on screen.</small></label>
+<label class="card"><input type="radio" name="css" value="0" data-lost="a readable layout"> <b>Delete it</b> <span>0 KB</span> <small>The page becomes hard to read.</small></label>
+</fieldset>
+<fieldset>
+<legend>The map from another site</legend>
+<label class="card"><input type="radio" name="map" value="190" checked> <b>Keep the live map</b> <span>190 KB</span> <small>Widgets often load fonts and trackers of their own.</small></label>
+<label class="card"><input type="radio" name="map" value="0"> <b>Link to the map</b> <span>0 KB</span> <small>Visitors open it only when they need it.</small></label>
+<label class="card"><input type="radio" name="map" value="0" data-lost="the address"> <b>Delete the map and the address</b> <span>0 KB</span> <small>Visitors cannot find the shop.</small></label>
+</fieldset>
+<button type="button" hidden>Start again</button>
+</form>
+</div>
+<div class="view live" aria-hidden="true"><div class="scene"><i style="--n:0;--h:6;--z:0rem"></i><i style="--n:1;--h:3.5;--z:6rem"></i><i style="--n:2;--h:1.6;--z:9.5rem"></i><i style="--n:3;--h:0.45;--z:11.1rem"></i><i style="--n:4;--h:0.95;--z:11.55rem"></i><i class="off" style="--h:0;--z:12.5rem"></i><i class="goal"></i></div></div>
+</div>
+<section class="glass">
+<h2>We made these choices too</h2>
+<p>These figures are real. They compare the first version of our Home page with today's, on a first visit in Chrome.</p>
+<dl class="real">
+<div><dt>Scripts</dt><dd><b>72.1 → {{scripts}}</b>We removed the framework.</dd></div>
+<div><dt>Styles</dt><dd><b>2.3 → {{styles}}</b>We share one small file.</dd></div>
+<div><dt>Icon</dt><dd><b>1.8 → 0.0 KB</b>We do not load one.</dd></div>
 </dl>
+</section>
 </main>
+<script type="module" src="/src/lab.ts"></script>
 </body>
 </html>

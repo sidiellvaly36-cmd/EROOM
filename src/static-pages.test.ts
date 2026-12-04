@@ -17,9 +17,9 @@ describe.each([
 ])('%s', (path, html) => {
   const page = new DOMParser().parseFromString(html, 'text/html')
 
-  it('is plain HTML that adds no media, and no scripts except on Home', () => {
+  it('is plain HTML that adds no media, and scripts only where a page is interactive', () => {
     expect(page.querySelector('img, iframe, video')).toBeNull()
-    expect(page.querySelectorAll('script')).toHaveLength(path === '/' ? 1 : 0)
+    expect(page.querySelectorAll('script')).toHaveLength(['/', '/lab', '/challenge'].includes(path) ? 1 : 0)
     expect(page.querySelector('link[rel="icon"]')?.getAttribute('href')).toMatch(/^data:/)
   })
 

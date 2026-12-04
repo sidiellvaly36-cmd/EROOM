@@ -1,5 +1,5 @@
 {
-  "measuredAt": "2026-12-03T22:12:31.957Z",
+  "measuredAt": "2026-12-04T02:16:10.524Z",
   "browser": "Chrome/158.0.8127.37",
   "node": "v25.8.1",
   "runs": 5,
@@ -7,13 +7,13 @@
     {
       "label": "Home",
       "path": "/",
-      "bytes": 6711,
+      "bytes": 9786,
       "samples": [
-        6711,
-        6711,
-        6711,
-        6711,
-        6711
+        9786,
+        9786,
+        9786,
+        9786,
+        9786
       ],
       "requests": [
         {
@@ -21,48 +21,41 @@
           "type": "Document",
           "status": 200,
           "encoding": "gzip",
-          "bytes": 2453
+          "bytes": 2968
         },
         {
-          "path": "/assets/index-B2YeuTip.js",
-          "type": "Script",
-          "status": 200,
-          "encoding": "none",
-          "bytes": 952
-        },
-        {
-          "path": "/assets/journey-DYPwmlwD.css",
-          "type": "Stylesheet",
-          "status": 200,
-          "encoding": "none",
-          "bytes": 781
-        },
-        {
-          "path": "/assets/mission-C5F5drVA.css",
+          "path": "/assets/journey-CCskuGPB.css",
           "type": "Stylesheet",
           "status": 200,
           "encoding": "gzip",
-          "bytes": 991
+          "bytes": 3465
         },
         {
-          "path": "/assets/journey-Cbz2m6gR.js",
+          "path": "/assets/index-coinvDNQ.js",
           "type": "Script",
           "status": 200,
           "encoding": "gzip",
-          "bytes": 1534
+          "bytes": 1283
+        },
+        {
+          "path": "/assets/journey-D8AJGHdz.js",
+          "type": "Script",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2070
         }
       ]
     },
     {
       "label": "Explore",
       "path": "/explore",
-      "bytes": 4951,
+      "bytes": 8592,
       "samples": [
-        4951,
-        4951,
-        4951,
-        4951,
-        4951
+        8592,
+        8592,
+        8592,
+        8592,
+        8592
       ],
       "requests": [
         {
@@ -70,34 +63,34 @@
           "type": "Document",
           "status": 200,
           "encoding": "gzip",
-          "bytes": 2636
+          "bytes": 3057
         },
         {
-          "path": "/assets/journey-DYPwmlwD.css",
+          "path": "/assets/journey-CCskuGPB.css",
           "type": "Stylesheet",
           "status": 200,
-          "encoding": "none",
-          "bytes": 781
+          "encoding": "gzip",
+          "bytes": 3465
         },
         {
-          "path": "/assets/journey-Cbz2m6gR.js",
+          "path": "/assets/journey-D8AJGHdz.js",
           "type": "Script",
           "status": 200,
           "encoding": "gzip",
-          "bytes": 1534
+          "bytes": 2070
         }
       ]
     },
     {
       "label": "Lab",
       "path": "/lab",
-      "bytes": 4588,
+      "bytes": 10082,
       "samples": [
-        4588,
-        4588,
-        4588,
-        4588,
-        4588
+        10082,
+        10082,
+        10082,
+        10082,
+        10082
       ],
       "requests": [
         {
@@ -105,41 +98,41 @@
           "type": "Document",
           "status": 200,
           "encoding": "gzip",
-          "bytes": 1282
+          "bytes": 3449
         },
         {
-          "path": "/assets/journey-DYPwmlwD.css",
-          "type": "Stylesheet",
-          "status": 200,
-          "encoding": "none",
-          "bytes": 781
-        },
-        {
-          "path": "/assets/mission-C5F5drVA.css",
-          "type": "Stylesheet",
-          "status": 200,
-          "encoding": "gzip",
-          "bytes": 991
-        },
-        {
-          "path": "/assets/journey-Cbz2m6gR.js",
+          "path": "/assets/lab-Dqym-mMJ.js",
           "type": "Script",
           "status": 200,
           "encoding": "gzip",
-          "bytes": 1534
+          "bytes": 1098
+        },
+        {
+          "path": "/assets/journey-CCskuGPB.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3465
+        },
+        {
+          "path": "/assets/journey-D8AJGHdz.js",
+          "type": "Script",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2070
         }
       ]
     },
     {
       "label": "Challenge",
       "path": "/challenge",
-      "bytes": 4636,
+      "bytes": 10834,
       "samples": [
-        4636,
-        4636,
-        4636,
-        4636,
-        4636
+        10834,
+        10834,
+        10834,
+        10834,
+        10834
       ],
       "requests": [
         {
@@ -147,41 +140,41 @@
           "type": "Document",
           "status": 200,
           "encoding": "gzip",
-          "bytes": 1330
+          "bytes": 3667
         },
         {
-          "path": "/assets/journey-DYPwmlwD.css",
-          "type": "Stylesheet",
-          "status": 200,
-          "encoding": "none",
-          "bytes": 781
-        },
-        {
-          "path": "/assets/mission-C5F5drVA.css",
-          "type": "Stylesheet",
-          "status": 200,
-          "encoding": "gzip",
-          "bytes": 991
-        },
-        {
-          "path": "/assets/journey-Cbz2m6gR.js",
+          "path": "/assets/challenge-JHkGuPgK.js",
           "type": "Script",
           "status": 200,
           "encoding": "gzip",
-          "bytes": 1534
+          "bytes": 1632
+        },
+        {
+          "path": "/assets/journey-CCskuGPB.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3465
+        },
+        {
+          "path": "/assets/journey-D8AJGHdz.js",
+          "type": "Script",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2070
         }
       ]
     },
     {
       "label": "Impact",
       "path": "/impact",
-      "bytes": 3424,
+      "bytes": 8296,
       "samples": [
-        3424,
-        3424,
-        3424,
-        3424,
-        3424
+        8296,
+        8296,
+        8296,
+        8296,
+        8296
       ],
       "requests": [
         {
@@ -189,34 +182,34 @@
           "type": "Document",
           "status": 200,
           "encoding": "gzip",
-          "bytes": 1109
+          "bytes": 2761
         },
         {
-          "path": "/assets/journey-DYPwmlwD.css",
+          "path": "/assets/journey-CCskuGPB.css",
           "type": "Stylesheet",
           "status": 200,
-          "encoding": "none",
-          "bytes": 781
+          "encoding": "gzip",
+          "bytes": 3465
         },
         {
-          "path": "/assets/journey-Cbz2m6gR.js",
+          "path": "/assets/journey-D8AJGHdz.js",
           "type": "Script",
           "status": 200,
           "encoding": "gzip",
-          "bytes": 1534
+          "bytes": 2070
         }
       ]
     },
     {
       "label": "Resources",
       "path": "/resources",
-      "bytes": 3988,
+      "bytes": 8351,
       "samples": [
-        3988,
-        3988,
-        3988,
-        3988,
-        3988
+        8351,
+        8351,
+        8351,
+        8351,
+        8351
       ],
       "requests": [
         {
@@ -224,21 +217,21 @@
           "type": "Document",
           "status": 200,
           "encoding": "gzip",
-          "bytes": 1673
+          "bytes": 2816
         },
         {
-          "path": "/assets/journey-DYPwmlwD.css",
-          "type": "Stylesheet",
-          "status": 200,
-          "encoding": "none",
-          "bytes": 781
-        },
-        {
-          "path": "/assets/journey-Cbz2m6gR.js",
+          "path": "/assets/journey-D8AJGHdz.js",
           "type": "Script",
           "status": 200,
           "encoding": "gzip",
-          "bytes": 1534
+          "bytes": 2070
+        },
+        {
+          "path": "/assets/journey-CCskuGPB.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3465
         }
       ]
     }
@@ -246,101 +239,101 @@
   "coldPairs": [
     {
       "pair": "Home -> Explore",
-      "bytes": 4951,
+      "bytes": 8592,
       "limit": 14000,
       "status": "PASS",
-      "reduction": 26.225599761585457
+      "reduction": 12.20110361741263
     },
     {
       "pair": "Explore -> Lab",
-      "bytes": 4588,
+      "bytes": 10082,
       "limit": 14000,
       "status": "PASS",
-      "reduction": 7.331852151080589
+      "reduction": -17.34171322160149
     },
     {
       "pair": "Lab -> Challenge",
-      "bytes": 4636,
+      "bytes": 10834,
       "limit": 14000,
       "status": "PASS",
-      "reduction": -1.046207497820401
+      "reduction": -7.458837532235668
     },
     {
       "pair": "Challenge -> Impact",
-      "bytes": 3424,
+      "bytes": 8296,
       "limit": 14000,
       "status": "PASS",
-      "reduction": 26.143226919758412
+      "reduction": 23.42625069226509
     },
     {
       "pair": "Impact -> Resources",
-      "bytes": 3988,
+      "bytes": 8351,
       "limit": 14000,
       "status": "PASS",
-      "reduction": -16.47196261682243
+      "reduction": -0.662970106075217
     }
   ],
   "session": [
     {
       "label": "Home",
-      "bytes": 6711
+      "bytes": 9786
     },
     {
       "label": "Explore",
-      "bytes": 2994
+      "bytes": 3415
     },
     {
       "label": "Lab",
-      "bytes": 1819
+      "bytes": 4905
     },
     {
       "label": "Challenge",
-      "bytes": 1867
+      "bytes": 5657
     },
     {
       "label": "Impact",
-      "bytes": 1467
+      "bytes": 3119
     },
     {
       "label": "Resources",
-      "bytes": 2031
+      "bytes": 3174
     }
   ],
   "sessionPairs": [
     {
       "pair": "Home -> Explore",
-      "bytes": 2994,
+      "bytes": 3415,
       "limit": 14000,
       "status": "PASS",
-      "reduction": 55.38667858739383
+      "reduction": 65.10320866544042
     },
     {
       "pair": "Explore -> Lab",
-      "bytes": 1819,
+      "bytes": 4905,
       "limit": 14000,
       "status": "PASS",
-      "reduction": 39.24515698062792
+      "reduction": -43.63103953147877
     },
     {
       "pair": "Lab -> Challenge",
-      "bytes": 1867,
+      "bytes": 5657,
       "limit": 14000,
       "status": "PASS",
-      "reduction": -2.638812534359538
+      "reduction": -15.331294597349643
     },
     {
       "pair": "Challenge -> Impact",
-      "bytes": 1467,
+      "bytes": 3119,
       "limit": 14000,
       "status": "PASS",
-      "reduction": 21.424745581146222
+      "reduction": 44.86476931235637
     },
     {
       "pair": "Impact -> Resources",
-      "bytes": 2031,
+      "bytes": 3174,
       "limit": 14000,
       "status": "PASS",
-      "reduction": -38.445807770961146
+      "reduction": -1.7633857005450466
     }
   ],
   "routes": [
@@ -354,15 +347,15 @@
     {
       "url": "/explore",
       "status": 200,
-      "page": "Cut the unnecessary.",
-      "afterRefresh": "Cut the unnecessary.",
+      "page": "Find the weight.",
+      "afterRefresh": "Find the weight.",
       "result": "PASS"
     },
     {
       "url": "/explore/",
       "status": 200,
-      "page": "Cut the unnecessary.",
-      "afterRefresh": "Cut the unnecessary.",
+      "page": "Find the weight.",
+      "afterRefresh": "Find the weight.",
       "result": "PASS"
     },
     {
@@ -462,1969 +455,3593 @@
       "page": "Home",
       "text": "Skip to main content",
       "heading": false,
-      "color": "rgb(183,243,74)",
-      "background": "rgb(11,16,32)",
-      "ratio": 14.363987631007513
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
     },
     {
       "page": "Home",
       "text": "EROOM",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Home",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Explore",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Lab",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Challenge",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Impact",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Resources",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "The future",
       "heading": true,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "of the web",
       "heading": true,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "is lighter.",
       "heading": true,
-      "color": "rgb(183,243,74)",
-      "background": "rgb(11,16,32)",
-      "ratio": 14.363987631007513
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
     },
     {
       "page": "Home",
       "text": "Welcome to Mission 1 MO. Over six short ",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "Start the mission",
       "heading": false,
-      "color": "rgb(11,16,32)",
-      "background": "rgb(183,243,74)",
-      "ratio": 14.363987631007513
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "This page",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
-      "text": "6.7 KB",
+      "text": "9.8 KB",
       "heading": false,
-      "color": "rgb(183,243,74)",
-      "background": "rgb(11,16,32)",
-      "ratio": 14.363987631007513
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
     },
     {
       "page": "Home",
       "text": "Original Home",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "77.1 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
-      "text": "Drawn to scale. Both are first-visit dow",
+      "text": "Drawn to scale, from first visits measur",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "What is digital weight?",
       "heading": true,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "It is everything your device downloads t",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "Your mission",
       "heading": true,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Stages visited  6 of 6",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "6 of 6",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Home",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "See what this page weighs.",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "Explore",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Find out where the weight comes from.",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "Lab",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Decide what to cut first.",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "Challenge",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Test what you have learned.",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "Impact",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Look at the results.",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "Resources",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Read the guidelines behind the mission.",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Home",
+      "text": "Achievements",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Home",
+      "text": "First Contact",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Home",
+      "text": "Open your first stage.",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Home",
+      "text": "Weight Detective",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Home",
+      "text": "Visit Explore.",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Home",
+      "text": "Optimizer",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Home",
+      "text": "Reach the goal in the Lab.",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Home",
+      "text": "Eco Thinker",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Home",
+      "text": "Finish the Challenge.",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Home",
+      "text": "Mission Complete",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Home",
+      "text": "Do all of this and visit all six stages.",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "What this visit downloaded",
       "heading": true,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Page",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "0.0 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Scripts",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "0.0 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Styles",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "0.0 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Images",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "0.0 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Files requested",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
-      "text": "5",
+      "text": "4",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Reported by your browser. Files reused f",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "Stage 1 of 6",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "1 of 6",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
-      "text": "Page weight 6.7 KB",
+      "text": "Page weight 9.8 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
-      "text": "6.7 KB",
+      "text": "9.8 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Downloaded now 0.0 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "0.0 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
-      "text": "Session total 14.7 KB",
+      "text": "Session total 28.0 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
-      "text": "14.7 KB",
+      "text": "28.0 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Home",
       "text": "Challenge rule PASS, under 14 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Home",
       "text": "PASS, under 14 KB",
       "heading": false,
-      "color": "rgb(183,243,74)",
-      "background": "rgb(11,16,32)",
-      "ratio": 14.363987631007513
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
+    },
+    {
+      "page": "Home",
+      "text": "Pause motion",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(186,230,253)",
+      "ratio": 13.453089024307879
     },
     {
       "page": "Explore",
       "text": "Skip to main content",
       "heading": false,
-      "color": "rgb(86,99,89)",
+      "color": "rgb(3,105,161)",
       "background": "rgb(255,255,255)",
-      "ratio": 6.316403918250929
+      "ratio": 5.933638668604332
     },
     {
       "page": "Explore",
-      "text": "eEROOM",
+      "text": "EROOM",
       "heading": false,
-      "color": "rgb(18,61,43)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 12.15206993214068
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
       "text": "Home",
       "heading": false,
-      "color": "rgb(86,99,89)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 6.316403918250929
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
       "text": "Explore",
       "heading": false,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(237,246,240)",
-      "ratio": 11.01872505288797
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
       "text": "Lab",
       "heading": false,
-      "color": "rgb(86,99,89)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 6.316403918250929
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
       "text": "Challenge",
       "heading": false,
-      "color": "rgb(86,99,89)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 6.316403918250929
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
       "text": "Impact",
       "heading": false,
-      "color": "rgb(86,99,89)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 6.316403918250929
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
       "text": "Resources",
       "heading": false,
-      "color": "rgb(86,99,89)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 6.316403918250929
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
-      "text": "Page 2 · Explore",
+      "text": "Find the weight.",
       "heading": true,
-      "color": "rgb(29,107,70)",
-      "background": "rgb(247,250,247)",
-      "ratio": 6.157100880647852
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
-      "text": "Cut the unnecessary.",
+      "text": "Before a page appears, every part of it ",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Explore",
+      "text": "Inside a heavy page",
       "heading": true,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
-      "text": "The web becomes lighter when each reques",
+      "text": "This was our own first Home page. It wei",
       "heading": false,
-      "color": "rgb(86,99,89)",
-      "background": "rgb(247,250,247)",
-      "ratio": 6.007247316176057
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Explore",
-      "text": "Optimization sequence",
+      "text": "JavaScript",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Explore",
+      "text": "93.5%72.1 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Explore",
+      "text": "93.5%",
+      "heading": false,
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
+    },
+    {
+      "page": "Explore",
+      "text": "CSS",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Explore",
+      "text": "3.0%2.3 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Explore",
+      "text": "3.0%",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Explore",
+      "text": "Icon",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Explore",
+      "text": "2.3%1.8 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Explore",
+      "text": "2.3%",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Explore",
+      "text": "HTML",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Explore",
+      "text": "1.2%0.9 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Explore",
+      "text": "1.2%",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Explore",
+      "text": "Drawn to scale from a first visit measur",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Explore",
+      "text": "Where weight comes from",
       "heading": true,
-      "color": "rgb(18,61,43)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 12.15206993214068
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
-      "text": "Measure transferred resources",
+      "text": "Images larger than their space",
       "heading": true,
-      "color": "rgb(18,61,43)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 12.15206993214068
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
-      "text": "Load the production build with an empty ",
+      "text": "A 4000 × 3000 photo shown at 800 × 600 s",
       "heading": false,
-      "color": "rgb(86,99,89)",
+      "color": "rgb(68,84,108)",
       "background": "rgb(255,255,255)",
-      "ratio": 6.316403918250929
+      "ratio": 7.691011399408026
     },
     {
       "page": "Explore",
-      "text": "Remove unused code",
+      "text": "Outline: pixels sent. Blue: pixels shown",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Explore",
+      "text": "Fonts you already have",
       "heading": true,
-      "color": "rgb(18,61,43)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 12.15206993214068
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
-      "text": "Ask whether the page still works without",
+      "text": "With web fonts, each weight can be one m",
       "heading": false,
-      "color": "rgb(86,99,89)",
+      "color": "rgb(68,84,108)",
       "background": "rgb(255,255,255)",
-      "ratio": 6.316403918250929
+      "ratio": 7.691011399408026
     },
     {
       "page": "Explore",
-      "text": "Compress and defer assets",
+      "text": "Third-party scripts",
       "heading": true,
-      "color": "rgb(18,61,43)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 12.15206993214068
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
-      "text": "Serve text with gzip or Brotli, size ima",
+      "text": "One line of code can start a chain of do",
       "heading": false,
-      "color": "rgb(86,99,89)",
+      "color": "rgb(68,84,108)",
       "background": "rgb(255,255,255)",
-      "ratio": 6.316403918250929
+      "ratio": 7.691011399408026
     },
     {
       "page": "Explore",
-      "text": "Retest with a cold cache",
-      "heading": true,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(255,255,255)",
-      "ratio": 12.15206993214068
-    },
-    {
-      "page": "Explore",
-      "text": "Repeat the first measurement under the s",
+      "text": "Share buttonIts scriptIts fontIts tracke",
       "heading": false,
-      "color": "rgb(86,99,89)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 6.316403918250929
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
-      "text": "Priorities",
-      "heading": true,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(255,255,255)",
-      "ratio": 12.15206993214068
-    },
-    {
-      "page": "Explore",
-      "text": "1. JavaScript",
+      "text": "Its scriptIts fontIts tracker",
       "heading": false,
-      "color": "rgb(23,37,29)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 15.923560744863059
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
-      "text": "It must be downloaded, parsed and run.",
+      "text": "Its font",
       "heading": false,
-      "color": "rgb(86,99,89)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 6.316403918250929
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
-      "text": "2. Images",
+      "text": "Its tracker",
       "heading": false,
-      "color": "rgb(23,37,29)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 15.923560744863059
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
-      "text": "Keep those that carry information.",
+      "text": "Illustration, not a measurement.",
       "heading": false,
-      "color": "rgb(86,99,89)",
+      "color": "rgb(68,84,108)",
       "background": "rgb(255,255,255)",
-      "ratio": 6.316403918250929
+      "ratio": 7.691011399408026
     },
     {
       "page": "Explore",
-      "text": "3. CSS",
+      "text": "Unused CSS",
       "heading": false,
-      "color": "rgb(23,37,29)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 15.923560744863059
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
-      "text": "Ship only the rules the page uses.",
+      "text": "Styles for other pages still travel with",
       "heading": false,
-      "color": "rgb(86,99,89)",
+      "color": "rgb(68,84,108)",
       "background": "rgb(255,255,255)",
-      "ratio": 6.316403918250929
+      "ratio": 7.691011399408026
     },
     {
       "page": "Explore",
-      "text": "4. Fonts",
+      "text": "Extra requests",
       "heading": false,
-      "color": "rgb(23,37,29)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 15.923560744863059
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
-      "text": "System fonts need no download.",
+      "text": "Every file brings its own headers, even ",
       "heading": false,
-      "color": "rgb(86,99,89)",
+      "color": "rgb(68,84,108)",
       "background": "rgb(255,255,255)",
-      "ratio": 6.316403918250929
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Explore",
+      "text": "Video",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Explore",
+      "text": "A background video can outweigh everythi",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Explore",
       "text": "Measure a page with Chrome DevTools",
       "heading": true,
-      "color": "rgb(18,61,43)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 12.15206993214068
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
       "text": "Open the page in an Incognito window and",
       "heading": false,
-      "color": "rgb(23,37,29)",
+      "color": "rgb(68,84,108)",
       "background": "rgb(255,255,255)",
-      "ratio": 15.923560744863059
+      "ratio": 7.691011399408026
     },
     {
       "page": "Explore",
       "text": "F12",
       "heading": false,
-      "color": "rgb(23,37,29)",
+      "color": "rgb(68,84,108)",
       "background": "rgb(255,255,255)",
-      "ratio": 15.923560744863059
+      "ratio": 7.691011399408026
     },
     {
       "page": "Explore",
       "text": "Select the Network panel and tick Disabl",
       "heading": false,
-      "color": "rgb(23,37,29)",
+      "color": "rgb(68,84,108)",
       "background": "rgb(255,255,255)",
-      "ratio": 15.923560744863059
+      "ratio": 7.691011399408026
     },
     {
       "page": "Explore",
       "text": "Network",
       "heading": false,
-      "color": "rgb(23,37,29)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 15.923560744863059
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
       "text": "Disable cache",
       "heading": false,
-      "color": "rgb(23,37,29)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 15.923560744863059
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
       "text": "Reload the page and wait for requests to",
       "heading": false,
-      "color": "rgb(23,37,29)",
+      "color": "rgb(68,84,108)",
       "background": "rgb(255,255,255)",
-      "ratio": 15.923560744863059
+      "ratio": 7.691011399408026
     },
     {
       "page": "Explore",
       "text": "Read “transferred” at the bottom of the ",
       "heading": false,
-      "color": "rgb(23,37,29)",
+      "color": "rgb(68,84,108)",
       "background": "rgb(255,255,255)",
-      "ratio": 15.923560744863059
+      "ratio": 7.691011399408026
     },
     {
       "page": "Explore",
-      "text": "“Resources”, next to it, is the size aft",
+      "text": "Remove what the page does not need, comp",
       "heading": false,
-      "color": "rgb(86,99,89)",
+      "color": "rgb(68,84,108)",
       "background": "rgb(255,255,255)",
-      "ratio": 6.316403918250929
+      "ratio": 7.691011399408026
     },
     {
       "page": "Explore",
       "text": "Network panel documentation",
       "heading": false,
-      "color": "rgb(29,107,70)",
+      "color": "rgb(3,105,161)",
       "background": "rgb(255,255,255)",
-      "ratio": 6.473969537239966
+      "ratio": 5.933638668604332
     },
     {
       "page": "Explore",
-      "text": "EROOM 2026",
+      "text": "Next stage: Lab",
       "heading": false,
-      "color": "rgb(86,99,89)",
-      "background": "rgb(247,250,247)",
-      "ratio": 6.007247316176057
-    },
-    {
-      "page": "Explore",
-      "text": "Less Weight. More Web.",
-      "heading": false,
-      "color": "rgb(86,99,89)",
-      "background": "rgb(247,250,247)",
-      "ratio": 6.007247316176057
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
       "text": "Stage 2 of 6",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Explore",
       "text": "2 of 6",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
-      "text": "Page weight 5.0 KB",
+      "text": "Page weight 8.6 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Explore",
-      "text": "5.0 KB",
+      "text": "8.6 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
       "text": "Downloaded now 0.0 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Explore",
       "text": "0.0 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
-      "text": "Session total 14.7 KB",
+      "text": "Session total 28.0 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Explore",
-      "text": "14.7 KB",
+      "text": "28.0 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Explore",
       "text": "Challenge rule PASS, under 14 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Explore",
       "text": "PASS, under 14 KB",
       "heading": false,
-      "color": "rgb(183,243,74)",
-      "background": "rgb(11,16,32)",
-      "ratio": 14.363987631007513
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
+    },
+    {
+      "page": "Explore",
+      "text": "Pause motion",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(186,230,253)",
+      "ratio": 13.453089024307879
     },
     {
       "page": "Lab",
       "text": "Skip to main content",
       "heading": false,
-      "color": "rgb(183,243,74)",
-      "background": "rgb(11,16,32)",
-      "ratio": 14.363987631007513
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
     },
     {
       "page": "Lab",
       "text": "EROOM",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Lab",
       "text": "Home",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Lab",
       "text": "Explore",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Lab",
       "text": "Lab",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Lab",
       "text": "Challenge",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Lab",
       "text": "Impact",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Lab",
       "text": "Resources",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Lab",
       "text": "Choose what to cut.",
       "heading": true,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Lab",
-      "text": "Most heavy pages can lose weight without",
+      "text": "A bakery's page weighs 2,500 KB. Get it ",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Lab",
-      "text": "Optimize large images",
+      "text": "This is a simulation. The bakery and its",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Lab",
-      "text": "Resize them to the space they fill, then",
+      "text": "This is a simulation.",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Lab",
-      "text": "Remove unnecessary JavaScript",
+      "text": "2,500 KB.",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Lab",
-      "text": "If HTML or CSS can do the job, the scrip",
+      "text": "Your goal is the line at 1 MB.",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Lab",
-      "text": "Delete unused CSS",
+      "text": "<p>The total needs JavaScript. Each choi",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "The photo of the bread",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "Keep the original",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "1,200 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "It is 4000 pixels wide, on a page that s",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "Resize it and save it as AVIF",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "90 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "It looks the same on the page.",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "Delete it",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "0 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "Visitors no longer see what the bakery s",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "The moving background",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "Keep the video",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "700 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "It plays for everyone, even on mobile da",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "Turn it into a GIF",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "1,100 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "GIF compresses movement badly, so the pa",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "Draw it with CSS",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "1 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "A gradient sets the mood in a few lines.",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "The menu script",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "Keep the whole library",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "320 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "The menu uses a small part of it.",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "Keep only the code it uses",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "40 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "The menu works exactly as before.",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "Use the HTML details element",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "0 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "It opens and closes with no script, and ",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "The stylesheet",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "Keep the whole theme",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "90 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Lab",
       "text": "Styles for other pages and old component",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Lab",
-      "text": "Draw effects instead of downloading them",
+      "text": "Keep only the styles in use",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Lab",
-      "text": "A gradient or a simple shape takes a few",
+      "text": "12 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Lab",
-      "text": "Question every external resource",
+      "text": "Nothing changes on screen.",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Lab",
-      "text": "Fonts, widgets and trackers often load f",
+      "text": "Delete it",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "0 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "The page becomes hard to read.",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "The map from another site",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "Keep the live map",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "190 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "Widgets often load fonts and trackers of",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "Link to the map",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "0 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "Visitors open it only when they need it.",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "Delete the map and the address",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "0 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "Visitors cannot find the shop.",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "Start again",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "We made these choices too",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "These figures are real. They compare the",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "Scripts",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "72.1 → 3.4 KBWe removed the framework.",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "72.1 → 3.4 KB",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "Styles",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "2.3 → 3.5 KBWe share one small file.",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "2.3 → 3.5 KB",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "Icon",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "1.8 → 0.0 KBWe do not load one.",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Lab",
+      "text": "1.8 → 0.0 KB",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Lab",
+      "text": "Next stage: Challenge",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Lab",
       "text": "Stage 3 of 6",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Lab",
       "text": "3 of 6",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Lab",
-      "text": "Page weight 4.6 KB",
+      "text": "Page weight 10.1 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Lab",
-      "text": "4.6 KB",
+      "text": "10.1 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Lab",
       "text": "Downloaded now 0.0 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Lab",
       "text": "0.0 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Lab",
-      "text": "Session total 14.7 KB",
+      "text": "Session total 28.0 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Lab",
-      "text": "14.7 KB",
+      "text": "28.0 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Lab",
       "text": "Challenge rule PASS, under 14 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Lab",
       "text": "PASS, under 14 KB",
       "heading": false,
-      "color": "rgb(183,243,74)",
-      "background": "rgb(11,16,32)",
-      "ratio": 14.363987631007513
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
+    },
+    {
+      "page": "Lab",
+      "text": "Pause motion",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(186,230,253)",
+      "ratio": 13.453089024307879
     },
     {
       "page": "Challenge",
       "text": "Skip to main content",
       "heading": false,
-      "color": "rgb(183,243,74)",
-      "background": "rgb(11,16,32)",
-      "ratio": 14.363987631007513
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
     },
     {
       "page": "Challenge",
       "text": "EROOM",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
       "text": "Home",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
       "text": "Explore",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
       "text": "Lab",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
       "text": "Challenge",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
       "text": "Impact",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
       "text": "Resources",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
       "text": "Which one is lighter?",
       "heading": true,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
-      "text": "Pick your answer, then open the question",
+      "text": "Six questions, one answer each. You can ",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Challenge",
-      "text": "A large photo: PNG or AVIF?",
+      "text": "0 right, 0 missed",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
-      "text": "AVIF. PNG keeps every pixel exactly, whi",
-      "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "text": "Which format makes a large photo lightes",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
-      "text": "A menu that opens and closes: a JavaScri",
+      "text": "PNG",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
-      "text": "The details element. It works with a key",
+      "text": "AVIF",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
-      "text": "Body text: a custom web font or a system",
+      "text": "JPEG",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
-      "text": "A system font. It is already on the devi",
+      "text": "Show the answer",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
-      "text": "A button: a styled div or the HTML butto",
+      "text": "AVIF. AVIF usually wins for photos. PNG ",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Challenge",
-      "text": "The button element. It is also the more ",
+      "text": "AVIF.",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
-      "text": "A page that is slow on the first visit: ",
-      "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "text": "What is the lightest way to build a menu",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
-      "text": "Fewer files. Caching only helps visitors",
+      "text": "The HTML details element",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "A JavaScript library",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "A short custom script",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "Show the answer",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "The HTML details element. The details el",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Challenge",
+      "text": "The HTML details element.",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "Which font costs nothing to load?",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "A custom web font",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "A single variable font",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "A system font",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "Show the answer",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "A system font. A system font is already ",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Challenge",
+      "text": "A system font.",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "Which button works for the most people?",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "A styled div",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "The HTML button element",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "An image with a click script",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "Show the answer",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "The HTML button element. Keyboards and s",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Challenge",
+      "text": "The HTML button element.",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "A page is slow on the first visit. What ",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "Longer caching",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "A loading animation",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "Fewer, smaller files",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "Show the answer",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "Fewer, smaller files. Caching only helps",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Challenge",
+      "text": "Fewer, smaller files.",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "A bakery wants a lighter page. What shou",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "A chat widget nobody opens",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "The photo of the bread",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "The opening hours",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "Show the answer",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "A chat widget nobody opens. Cut what vis",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Challenge",
+      "text": "A chat widget nobody opens.",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "Final score",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Challenge",
+      "text": "Achievement unlocked: Eco Thinker. See a",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Challenge",
+      "text": "See all your achievements",
+      "heading": false,
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
+    },
+    {
+      "page": "Challenge",
+      "text": "Next stage: Impact",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
       "text": "Stage 4 of 6",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Challenge",
       "text": "4 of 6",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
-      "text": "Page weight 4.6 KB",
+      "text": "Page weight 10.8 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Challenge",
-      "text": "4.6 KB",
+      "text": "10.8 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
       "text": "Downloaded now 0.0 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Challenge",
       "text": "0.0 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
-      "text": "Session total 14.7 KB",
+      "text": "Session total 28.0 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Challenge",
-      "text": "14.7 KB",
+      "text": "28.0 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Challenge",
       "text": "Challenge rule PASS, under 14 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Challenge",
       "text": "PASS, under 14 KB",
       "heading": false,
-      "color": "rgb(183,243,74)",
-      "background": "rgb(11,16,32)",
-      "ratio": 14.363987631007513
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
+    },
+    {
+      "page": "Challenge",
+      "text": "Pause motion",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(186,230,253)",
+      "ratio": 13.453089024307879
     },
     {
       "page": "Impact",
       "text": "Skip to main content",
       "heading": false,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
+    },
+    {
+      "page": "Impact",
+      "text": "EROOM",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Impact",
       "text": "Home",
       "heading": false,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Impact",
       "text": "Explore",
       "heading": false,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Impact",
       "text": "Lab",
       "heading": false,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Impact",
       "text": "Challenge",
       "heading": false,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Impact",
       "text": "Impact",
       "heading": false,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Impact",
       "text": "Resources",
       "heading": false,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
-    },
-    {
-      "page": "Impact",
-      "text": "Page 5 · Impact",
-      "heading": false,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Impact",
       "text": "Less transfer. More access.",
       "heading": true,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Impact",
+      "text": "87.3%",
+      "heading": false,
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
+    },
+    {
+      "page": "Impact",
+      "text": "less to download on Home. The original p",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "77,139 B",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Impact",
+      "text": "9.8 KB",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Impact",
+      "text": "Every page, before and after",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Impact",
+      "text": "Page",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "Original",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "Now",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "Saved",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "Home",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Impact",
+      "text": "77.1 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "9.8 KB",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Impact",
+      "text": "87.3%",
+      "heading": false,
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
+    },
+    {
+      "page": "Impact",
+      "text": "Explore",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Impact",
+      "text": "76.9 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "8.6 KB",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Impact",
+      "text": "88.8%",
+      "heading": false,
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
+    },
+    {
+      "page": "Impact",
+      "text": "Lab",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Impact",
+      "text": "New page",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "10.1 KB",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Impact",
+      "text": "–",
+      "heading": false,
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
+    },
+    {
+      "page": "Impact",
+      "text": "Challenge",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Impact",
+      "text": "New page",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "10.8 KB",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Impact",
+      "text": "–",
+      "heading": false,
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
+    },
+    {
+      "page": "Impact",
+      "text": "Impact",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Impact",
+      "text": "77.2 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "8.3 KB",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Impact",
+      "text": "89.2%",
+      "heading": false,
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
+    },
+    {
+      "page": "Impact",
+      "text": "Resources",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Impact",
+      "text": "77.1 KB",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "8.4 KB",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Impact",
+      "text": "89.2%",
+      "heading": false,
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
+    },
+    {
+      "page": "Impact",
+      "text": "First visits with an empty cache, measur",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "How we measure",
+      "heading": false,
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
+    },
+    {
+      "page": "Impact",
+      "text": "What we changed",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Impact",
+      "text": "Replaced the React app with plain HTML p",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "Kept only small scripts, for the parts t",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "Used fonts already on your device.",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "Drew every visual in code instead of loa",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "What we learned",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Impact",
+      "text": "The framework weighed far more than the ",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "Shared styles count on every page, so th",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "Cached files look weightless. Only a fir",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "What this does not prove",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Impact",
       "text": "A lighter page can load faster, consume ",
       "heading": false,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "There are 30 ways to go from one of thes",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "The figures on this page are measurement",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Impact",
       "text": "Impact is claimed only after a reproduci",
       "heading": false,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Impact",
+      "text": "Next stage: Resources",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Impact",
       "text": "Stage 5 of 6",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Impact",
       "text": "5 of 6",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Impact",
-      "text": "Page weight 3.4 KB",
+      "text": "Page weight 8.3 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Impact",
-      "text": "3.4 KB",
+      "text": "8.3 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Impact",
       "text": "Downloaded now 0.0 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Impact",
       "text": "0.0 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Impact",
-      "text": "Session total 14.7 KB",
+      "text": "Session total 28.0 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Impact",
-      "text": "14.7 KB",
+      "text": "28.0 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Impact",
       "text": "Challenge rule PASS, under 14 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Impact",
       "text": "PASS, under 14 KB",
       "heading": false,
-      "color": "rgb(183,243,74)",
-      "background": "rgb(11,16,32)",
-      "ratio": 14.363987631007513
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
+    },
+    {
+      "page": "Impact",
+      "text": "Pause motion",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(186,230,253)",
+      "ratio": 13.453089024307879
     },
     {
       "page": "Resources",
       "text": "Skip to main content",
       "heading": false,
-      "color": "rgb(18,61,43)",
+      "color": "rgb(3,105,161)",
       "background": "rgb(255,255,255)",
-      "ratio": 12.15206993214068
+      "ratio": 5.933638668604332
     },
     {
       "page": "Resources",
       "text": "EROOM",
       "heading": false,
-      "color": "rgb(18,61,43)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 12.15206993214068
+      "ratio": 17.85253496299567
     },
     {
       "page": "Resources",
       "text": "Home",
       "heading": false,
-      "color": "rgb(18,61,43)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 12.15206993214068
+      "ratio": 17.85253496299567
     },
     {
       "page": "Resources",
       "text": "Explore",
       "heading": false,
-      "color": "rgb(18,61,43)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 12.15206993214068
+      "ratio": 17.85253496299567
     },
     {
       "page": "Resources",
       "text": "Lab",
       "heading": false,
-      "color": "rgb(18,61,43)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 12.15206993214068
+      "ratio": 17.85253496299567
     },
     {
       "page": "Resources",
       "text": "Challenge",
       "heading": false,
-      "color": "rgb(18,61,43)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 12.15206993214068
+      "ratio": 17.85253496299567
     },
     {
       "page": "Resources",
       "text": "Impact",
       "heading": false,
-      "color": "rgb(18,61,43)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 12.15206993214068
+      "ratio": 17.85253496299567
     },
     {
       "page": "Resources",
       "text": "Resources",
       "heading": false,
-      "color": "rgb(18,61,43)",
+      "color": "rgb(15,23,42)",
       "background": "rgb(255,255,255)",
-      "ratio": 12.15206993214068
-    },
-    {
-      "page": "Resources",
-      "text": "Page 6 · Resources",
-      "heading": false,
-      "color": "rgb(23,37,29)",
-      "background": "rgb(247,250,247)",
-      "ratio": 15.144181529010464
+      "ratio": 17.85253496299567
     },
     {
       "page": "Resources",
       "text": "Text first. Always useful.",
       "heading": true,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Resources",
-      "text": "Browser APIs",
-      "heading": true,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
-    },
-    {
-      "page": "Resources",
-      "text": "Observe navigation and resource timing w",
+      "text": "The references behind this site, sorted ",
       "heading": false,
-      "color": "rgb(23,37,29)",
-      "background": "rgb(247,250,247)",
-      "ratio": 15.144181529010464
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Resources",
-      "text": "Semantic HTML",
-      "heading": true,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
-    },
-    {
-      "page": "Resources",
-      "text": "Use native structure instead of a render",
+      "text": "How we measure",
       "heading": false,
-      "color": "rgb(23,37,29)",
-      "background": "rgb(247,250,247)",
-      "ratio": 15.144181529010464
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
     },
     {
       "page": "Resources",
-      "text": "CSS only",
+      "text": "Guidelines",
       "heading": true,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Resources",
-      "text": "Use layout and visualization primitives ",
+      "text": "Start with what experts already agree on",
       "heading": false,
-      "color": "rgb(23,37,29)",
-      "background": "rgb(247,250,247)",
-      "ratio": 15.144181529010464
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Resources",
-      "text": "Cold cache",
-      "heading": true,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
-    },
-    {
-      "page": "Resources",
-      "text": "Compare cold loads and report cached or ",
+      "text": "Web Sustainability Guidelines W3C",
       "heading": false,
-      "color": "rgb(23,37,29)",
-      "background": "rgb(247,250,247)",
-      "ratio": 15.144181529010464
-    },
-    {
-      "page": "Resources",
-      "text": "References",
-      "heading": true,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
-    },
-    {
-      "page": "Resources",
-      "text": "Web Sustainability Guidelines (W3C)",
-      "heading": false,
-      "color": "rgb(23,37,29)",
-      "background": "rgb(247,250,247)",
-      "ratio": 15.144181529010464
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Resources",
       "text": "Web Sustainability Guidelines",
       "heading": false,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Resources",
-      "text": "Référentiel général d'écoconception (Fre",
+      "text": "Référentiel général d'écoconception Fren",
       "heading": false,
-      "color": "rgb(23,37,29)",
-      "background": "rgb(247,250,247)",
-      "ratio": 15.144181529010464
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Resources",
       "text": "Référentiel général d'écoconception",
       "heading": false,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Resources",
-      "text": "WCAG 2.2 quick reference (W3C)",
+      "text": "WCAG 2.2 quick reference W3C",
       "heading": false,
-      "color": "rgb(23,37,29)",
-      "background": "rgb(247,250,247)",
-      "ratio": 15.144181529010464
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Resources",
       "text": "WCAG 2.2 quick reference",
       "heading": false,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Resources",
-      "text": "HTML and accessibility (MDN)",
+      "text": "Semantic HTML",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "Use native structure instead of a render",
       "heading": false,
-      "color": "rgb(23,37,29)",
-      "background": "rgb(247,250,247)",
-      "ratio": 15.144181529010464
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Resources",
+      "text": "HTML and accessibility MDN",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Resources",
       "text": "HTML and accessibility",
       "heading": false,
-      "color": "rgb(18,61,43)",
-      "background": "rgb(247,250,247)",
-      "ratio": 11.557286460877629
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "HTML elements MDN",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Resources",
+      "text": "HTML elements",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "CSS only",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "Use layout and visualization primitives ",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Resources",
+      "text": "CSS grid layout MDN",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Resources",
+      "text": "CSS grid layout",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "Browser APIs",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "Observe navigation and resource timing w",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Resources",
+      "text": "Resource timing MDN",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Resources",
+      "text": "Resource timing",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "Cold cache",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "Compare cold loads and report cached or ",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Resources",
+      "text": "HTTP caching MDN",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Resources",
+      "text": "HTTP caching",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "Network panel Chrome DevTools",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Resources",
+      "text": "Network panel",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "EROOM",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "Read where the idea behind our name come",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Resources",
+      "text": "The genesis of EROOM Boavizta",
+      "heading": false,
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
+    },
+    {
+      "page": "Resources",
+      "text": "The genesis of EROOM",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "How we measure",
+      "heading": true,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "Page weight",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "Chrome opens each page with an empty cac",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "What counts",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "HTML, styles, scripts and response heade",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "Cached files",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "They add nothing to “Downloaded now”. “P",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "Challenge rule",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "Each page must be one third lighter than",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "Limits",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "We measured in Chrome on a local server,",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Resources",
+      "text": "Back to Home",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Resources",
       "text": "Stage 6 of 6",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Resources",
       "text": "6 of 6",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Resources",
-      "text": "Page weight 4.0 KB",
+      "text": "Page weight 8.4 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Resources",
-      "text": "4.0 KB",
+      "text": "8.4 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Resources",
       "text": "Downloaded now 0.0 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Resources",
       "text": "0.0 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Resources",
-      "text": "Session total 14.7 KB",
+      "text": "Session total 28.0 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Resources",
-      "text": "14.7 KB",
+      "text": "28.0 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Resources",
       "text": "Challenge rule PASS, under 14 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Resources",
       "text": "PASS, under 14 KB",
       "heading": false,
-      "color": "rgb(183,243,74)",
-      "background": "rgb(11,16,32)",
-      "ratio": 14.363987631007513
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
+    },
+    {
+      "page": "Resources",
+      "text": "Pause motion",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(186,230,253)",
+      "ratio": 13.453089024307879
     },
     {
       "page": "Not found",
       "text": "Skip to main content",
       "heading": false,
-      "color": "rgb(183,243,74)",
-      "background": "rgb(11,16,32)",
-      "ratio": 14.363987631007513
+      "color": "rgb(3,105,161)",
+      "background": "rgb(255,255,255)",
+      "ratio": 5.933638668604332
     },
     {
       "page": "Not found",
       "text": "EROOM",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Not found",
       "text": "Home",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Not found",
       "text": "Explore",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Not found",
       "text": "Lab",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Not found",
       "text": "Challenge",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Not found",
       "text": "Impact",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Not found",
       "text": "Resources",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Not found",
       "text": "Page not found",
       "heading": true,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Not found",
       "text": "This address does not exist. Choose a pa",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Not found",
       "text": "Stage none",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Not found",
       "text": "none",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Not found",
-      "text": "Page weight 4.2 KB",
+      "text": "Page weight 6.5 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Not found",
-      "text": "4.2 KB",
+      "text": "6.5 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Not found",
-      "text": "Downloaded now 0.9 KB",
+      "text": "Downloaded now 1.0 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Not found",
-      "text": "0.9 KB",
+      "text": "1.0 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Not found",
-      "text": "Session total 15.6 KB",
+      "text": "Session total 29.1 KB",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Not found",
-      "text": "15.6 KB",
+      "text": "29.1 KB",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
     },
     {
       "page": "Not found",
       "text": "Challenge rule Not a stage",
       "heading": false,
-      "color": "rgb(154,166,178)",
-      "background": "rgb(11,16,32)",
-      "ratio": 7.637343463923848
+      "color": "rgb(68,84,108)",
+      "background": "rgb(255,255,255)",
+      "ratio": 7.691011399408026
     },
     {
       "page": "Not found",
       "text": "Not a stage",
       "heading": false,
-      "color": "rgb(245,247,242)",
-      "background": "rgb(11,16,32)",
-      "ratio": 17.55221160035758
+      "color": "rgb(15,23,42)",
+      "background": "rgb(255,255,255)",
+      "ratio": 17.85253496299567
+    },
+    {
+      "page": "Not found",
+      "text": "Pause motion",
+      "heading": false,
+      "color": "rgb(15,23,42)",
+      "background": "rgb(186,230,253)",
+      "ratio": 13.453089024307879
     }
   ],
   "linksChecked": 36,

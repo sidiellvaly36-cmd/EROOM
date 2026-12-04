@@ -4,12 +4,12 @@
 
 | Page | Original React app | Current site |
 |---|---:|---:|
-| Home | 77,139 | 6,711 |
-| Explore | 76,898 | 4,951 |
-| Resources | 77,069 | 3,988 |
-| Impact | 77,164 | 3,424 |
-| Lab | none | 4,588 |
-| Challenge | none | 4,636 |
+| Home | 77,139 | 8,757 |
+| Explore | 76,898 | 7,720 |
+| Resources | 77,069 | 7,518 |
+| Impact | 77,164 | 7,399 |
+| Lab | none | 9,185 |
+| Challenge | none | 8,666 |
 
 Measured with `npm run measure` on 2026-12-03. The original version is Git commit `e11048a`.
 
@@ -17,6 +17,7 @@ Measured with `npm run measure` on 2026-12-03. The original version is Git commi
 
 - Removed React from every page. It was about 70 KB of each page load.
 - Pages share one small stylesheet and one small script, so the browser can reuse them.
+- Code used only by Home, the Lab or the Challenge is loaded only there.
 - Fonts come from the visitor's device. There are no images.
 
 ## Content changes
@@ -26,4 +27,3 @@ Page content has changed since the original version, so the figures compare page
 ## Remaining
 
 - The deployed site has not been measured.
-- `public/icons.svg` and `src/assets/` are unused starter files. They are never downloaded by visitors.
